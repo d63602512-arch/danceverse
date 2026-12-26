@@ -3,651 +3,675 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>DanceVerse World Academy — Zero to World #1 Dancer &amp; Govt School Job</title>
-<meta name="theme-color" content="#ffffff">
+<title>DanceVerse World Academy</title>
+<meta name="theme-color" content="#0b1021">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DanceVerse">
+<link id="dynamic-icon" rel="icon" type="image/png">
+<link id="apple-icon" rel="apple-touch-icon">
+<link id="app-manifest" rel="manifest">
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
-  body { background: #f8f9fa; color: #202124; padding-bottom: 76px; }
-  .ticker-wrap { background: #202124; color: #ffffff; overflow: hidden; white-space: nowrap; padding: 8px 0; font-size: 13px; font-weight: 600; border-bottom: 2px solid #1a73e8; }
-  .ticker-track { display: inline-block; will-change: transform; }
-  .header { background: #ffffff; padding: 14px 12px 12px; text-align: center; border-bottom: 1px solid #dadce0; }
-  .brand-title { font-size: 26px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 4px; }
-  .c-blue { color: #4285F4; }
-  .c-red { color: #EA4335; }
-  .c-yellow { color: #FBBC05; }
-  .c-green { color: #34A853; }
-  .subtitle { font-size: 12.5px; color: #5f6368; margin-bottom: 10px; font-weight: 500; }
-  .top-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-bottom: 8px; }
-  .pill-btn { border: 1px solid #dadce0; background: #ffffff; color: #202124; padding: 6px 11px; border-radius: 20px; font-size: 12px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; }
-  .pill-btn.active { background: #e8f0fe; color: #1967d2; border-color: #1967d2; }
-  .pill-btn.gold { background: #fef7e0; color: #b06000; border-color: #f9ab00; }
-  .search-box { display: flex; align-items: center; background: #ffffff; border: 1.5px solid #dadce0; border-radius: 24px; padding: 6px 10px; max-width: 600px; margin: 0 auto; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
-  .search-box input { flex: 1; border: none; outline: none; font-size: 14px; padding: 6px 8px; background: transparent; color: #202124; }
-  .icon-btn { border: none; background: #f1f3f4; color: #202124; width: 34px; height: 34px; border-radius: 50%; font-size: 16px; cursor: pointer; margin-left: 4px; display: inline-flex; align-items: center; justify-content: center; }
-  .go-btn { border: none; background: #1a73e8; color: #ffffff; padding: 7px 14px; border-radius: 18px; font-size: 13px; font-weight: 700; cursor: pointer; margin-left: 5px; }
-  .container { max-width: 640px; margin: 0 auto; padding: 10px; }
-  .partner-banner { background: #fff8e1; border: 1.5px solid #fbbc04; border-radius: 12px; padding: 10px 12px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-  .partner-text { font-size: 12.5px; color: #3c4043; }
-  .partner-text strong { color: #b06000; display: block; font-size: 13px; }
-  .partner-btn { background: #f9ab00; color: #202124; border: none; padding: 7px 11px; border-radius: 8px; font-size: 12px; font-weight: 700; cursor: pointer; white-space: nowrap; }
-  .answer-card { background: #ffffff; border: 1px solid #dadce0; border-radius: 14px; padding: 14px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
-  .status-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: 11.5px; color: #137333; font-weight: 700; }
-  .answer-text { font-size: 14.5px; line-height: 1.55; color: #202124; margin-bottom: 12px; white-space: pre-line; }
-  .action-row { display: flex; flex-wrap: wrap; gap: 6px; }
-  .act-btn { border: none; padding: 8px 12px; border-radius: 8px; font-size: 12.5px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; text-decoration: none; }
-  .btn-speak { background: #1e8e3e; color: #ffffff; }
-  .btn-stop { background: #d93025; color: #ffffff; }
-  .btn-google { background: #e8f0fe; color: #1967d2; }
-  .btn-yt { background: #fce8e6; color: #c5221f; }
-  .section-card { background: #ffffff; border: 1px solid #dadce0; border-radius: 14px; padding: 12px; margin-bottom: 12px; }
-  .section-title { font-size: 15px; font-weight: 800; color: #1a73e8; margin-bottom: 10px; display: flex; align-items: center; gap: 6px; }
-  .beat-box { background: #f1f3f4; border-radius: 10px; padding: 10px; text-align: center; margin-bottom: 8px; }
-  .beat-display { font-size: 28px; font-weight: 900; color: #1a73e8; letter-spacing: 2px; margin-bottom: 8px; }
-  .beat-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
-  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-  .tool-btn { background: #f8f9fa; border: 1px solid #dadce0; border-radius: 10px; padding: 10px; text-align: left; cursor: pointer; transition: 0.15s; }
-  .tool-btn:active { background: #e8f0fe; border-color: #1a73e8; }
-  .tool-head { font-size: 13px; font-weight: 700; color: #202124; margin-bottom: 3px; }
-  .tool-sub { font-size: 11.5px; color: #5f6368; line-height: 1.3; }
-  .bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; background: #ffffff; border-top: 1px solid #dadce0; display: flex; justify-content: space-around; padding: 6px 0; z-index: 100; }
-  .nav-item { border: none; background: transparent; color: #5f6368; font-size: 11px; font-weight: 700; display: flex; flex-direction: column; align-items: center; gap: 2px; cursor: pointer; padding: 2px 6px; }
-  .nav-item.active { color: #1a73e8; }
-  .modal-bg { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.55); z-index: 200; align-items: center; justify-content: center; padding: 16px; }
-  .modal-box { background: #ffffff; border-radius: 14px; padding: 16px; width: 100%; max-width: 420px; }
-  .modal-box h3 { font-size: 16px; margin-bottom: 10px; color: #202124; }
-  .modal-box input { width: 100%; padding: 9px 10px; border: 1px solid #dadce0; border-radius: 8px; margin-bottom: 10px; font-size: 13.5px; }
-  .modal-actions { display: flex; justify-content: flex-end; gap: 8px; }
+  *{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;-webkit-tap-highlight-color:transparent;}
+  body{background:#f8fafc;color:#0f172a;padding-bottom:78px;}
+  .ticker-wrap{background:#090d16;color:#fff;overflow:hidden;white-space:nowrap;padding:7px 0;font-size:12px;font-weight:700;border-bottom:2px solid #f59e0b;}
+  .ticker-track{display:inline-block;white-space:nowrap;will-change:transform;}
+  .header{background:#fff;padding:12px 14px 10px;text-align:center;border-bottom:1px solid #e2e8f0;box-shadow:0 2px 6px rgba(0,0,0,0.04);}
+  .logo-row{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:4px;}
+  .app-logo-img{width:46px;height:46px;border-radius:12px;box-shadow:0 3px 10px rgba(0,0,0,0.25);border:1.5px solid #f59e0b;}
+  .brand-title{font-size:23px;font-weight:900;letter-spacing:-0.5px;}
+  .c1{color:#2563eb;}.c2{color:#dc2626;}.c3{color:#f59e0b;}.c4{color:#16a34a;}
+  .subtitle{font-size:11.5px;color:#475569;font-weight:600;margin-bottom:9px;}
+  .top-pills{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin-bottom:10px;}
+  .pill{border:1px solid #cbd5e1;background:#f1f5f9;color:#0f172a;padding:5px 10px;border-radius:20px;font-size:11.5px;font-weight:700;cursor:pointer;}
+  .pill.gold{background:#fef3c7;border-color:#f59e0b;color:#92400e;}
+  .search-box{display:flex;align-items:center;background:#fff;border:2px solid #2563eb;border-radius:28px;padding:4px 6px 4px 14px;box-shadow:0 3px 10px rgba(37,99,235,0.12);}
+  .search-box input{flex:1;border:none;outline:none;font-size:14px;color:#0f172a;background:transparent;}
+  .mic-btn{background:#f1f5f9;border:none;width:36px;height:36px;border-radius:50%;font-size:16px;margin-right:5px;cursor:pointer;}
+  .go-btn{background:#2563eb;color:#fff;border:none;padding:8px 15px;border-radius:22px;font-weight:800;font-size:13px;cursor:pointer;}
+  .wrap{padding:10px 12px;max-width:650px;margin:0 auto;}
+  .banner{background:linear-gradient(135deg,#fffbeb,#fef3c7);border:1.5px solid #f59e0b;border-radius:14px;padding:11px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;}
+  .banner-txt h4{font-size:13px;color:#92400e;font-weight:800;}
+  .banner-txt p{font-size:11px;color:#78350f;margin-top:2px;}
+  .banner-btn{background:#f59e0b;color:#fff;border:none;padding:8px 12px;border-radius:10px;font-weight:800;font-size:12px;white-space:nowrap;cursor:pointer;}
+  .ai-card{background:#fff;border:1.5px solid #93c5fd;border-radius:16px;padding:12px;margin-bottom:12px;box-shadow:0 4px 12px rgba(37,99,235,0.08);}
+  .ai-top{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:800;color:#16a34a;margin-bottom:6px;}
+  .ai-ans{font-size:13.5px;line-height:1.55;color:#1e293b;font-weight:600;margin-bottom:10px;}
+  .ai-btns{display:flex;gap:7px;flex-wrap:wrap;}
+  .btn-speak{background:#16a34a;color:#fff;border:none;padding:8px 12px;border-radius:10px;font-weight:800;font-size:12px;cursor:pointer;}
+  .btn-stop{background:#dc2626;color:#fff;border:none;padding:8px 12px;border-radius:10px;font-weight:800;font-size:12px;cursor:pointer;}
+  .btn-proof{background:#e0f2fe;color:#0369a1;border:1px solid #7dd3fc;padding:8px 11px;border-radius:10px;font-weight:800;font-size:12px;text-decoration:none;display:inline-block;}
+  .btn-yt{background:#fee2e2;color:#b91c1c;border:1px solid #fca5a5;padding:8px 11px;border-radius:10px;font-weight:800;font-size:12px;text-decoration:none;display:inline-block;}
+  .sec-card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:12px;margin-bottom:12px;box-shadow:0 2px 6px rgba(0,0,0,0.03);}
+  .sec-title{font-size:14.5px;font-weight:900;color:#1e3a8a;margin-bottom:9px;display:flex;align-items:center;gap:6px;}
+  .beat-box{background:#eff6ff;border:1.5px solid #bfdbfe;border-radius:12px;padding:12px;text-align:center;}
+  .beat-nums{font-size:24px;font-weight:900;color:#2563eb;letter-spacing:4px;margin-bottom:10px;}
+  .beat-nums span.active{background:#f59e0b;color:#fff;padding:2px 8px;border-radius:8px;}
+  .beat-ctrls{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;}
+  .b-btn{border:none;padding:8px 13px;border-radius:10px;font-weight:800;font-size:12px;cursor:pointer;color:#fff;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .tool-btn{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:12px;padding:10px;text-align:left;cursor:pointer;}
+  .tool-btn:active{background:#eff6ff;border-color:#2563eb;}
+  .tool-btn b{display:block;font-size:12.5px;color:#0f172a;margin-bottom:3px;}
+  .tool-btn span{display:block;font-size:11px;color:#475569;line-height:1.3;}
+  .mall-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .mall-link{display:block;background:#f0fdf4;border:1.5px solid #86efac;border-radius:11px;padding:9px;text-decoration:none;color:#14532d;font-weight:800;font-size:12px;text-align:center;}
+  .bottom-nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1.5px solid #cbd5e1;display:flex;justify-content:space-around;padding:6px 2px;z-index:99;}
+  .nav-item{border:none;background:none;font-size:10.5px;font-weight:800;color:#475569;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;}
+  .nav-item.active{color:#2563eb;}
+  .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:200;align-items:center;justify-content:center;padding:16px;}
+  .modal-box{background:#fff;border-radius:16px;padding:16px;width:100%;max-width:400px;}
+  .modal-box h3{font-size:16px;margin-bottom:10px;color:#0f172a;}
+  .modal-box label{display:block;font-size:12px;font-weight:700;margin:8px 0 4px;color:#334155;}
+  .modal-box input{width:100%;padding:9px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:13px;}
+  .modal-btns{display:flex;gap:8px;margin-top:14px;}
+  .save-btn{flex:1;background:#16a34a;color:#fff;border:none;padding:10px;border-radius:10px;font-weight:800;cursor:pointer;}
+  .close-btn{background:#e2e8f0;color:#0f172a;border:none;padding:10px 14px;border-radius:10px;font-weight:800;cursor:pointer;}
 </style>
 </head>
 <body>
 
 <div class="ticker-wrap">
   <div class="ticker-track" id="tickerTrack">
-    🏆 DanceVerse World Academy • Zero ਤੋਂ World #1 ਡਾਂਸਰ ਤੇ APS / AFS / JNV / KVS ਸਰਕਾਰੀ ਸਕੂਲ ਡਾਂਸ ਟੀਚਰ ਗਾਈਡ • 8-Count Live Beat Studio • ਪੰਜਾਬੀ • हिंदी • English 🔊 &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 🏆 DanceVerse World Academy • Zero to World #1 Dancer &amp; Govt School Dance Teacher Career Roadmap • Live Beat Counter &amp; Voice Coach 🔊
+    🏆 DanceVerse World Academy • Zero to World #1 Dancer & Govt School (APS • AFS • JNV • KVS) Teacher Career Guide • 8-Count Live Beat Studio • ਪੰਜਾਬੀ • हिंदी • English 🔊 &nbsp;&nbsp;&nbsp;&nbsp; 🏆 DanceVerse World Academy • Zero to World #1 Dancer & Govt School (APS • AFS • JNV • KVS) Teacher Career Guide • 8-Count Live Beat Studio • ਪੰਜਾਬੀ • हिंदी • English 🔊
   </div>
 </div>
 
 <div class="header">
-  <div class="brand-title">
-    <span class="c-blue">Dance</span><span class="c-red">Verse</span> <span class="c-yellow">World</span> <span class="c-green">Academy</span>
+  <div class="logo-row">
+    <img id="headerLogo" class="app-logo-img" alt="DanceVerse Logo">
+    <div class="brand-title"><span class="c1">Dance</span><span class="c2">Verse</span> <span class="c3">World</span> <span class="c4">Academy</span></div>
   </div>
   <div class="subtitle" id="subTitle">Zero से World #1 डांसर और सरकारी स्कूल (APS • AFS • JNV • KVS) टीचर करियर गाइड</div>
-
-  <div class="top-controls">
-    <button class="pill-btn active" id="langBtn" onclick="cycleLang()">🌐 भाषा: हिंदी</button>
-    <button class="pill-btn" id="voiceToggleBtn" onclick="toggleVoice()">🔊 आवाज़: चालू</button>
-    <button class="pill-btn gold" onclick="openEarnModal()">💰 फीस व कमाई सेटअप</button>
+  <div class="top-pills">
+    <button class="pill" onclick="cycleLang()" id="langBtn">🌐 भाषा: हिंदी</button>
+    <button class="pill" onclick="toggleVoice()" id="voiceToggleBtn">🔊 आवाज़: चालू</button>
+    <button class="pill gold" onclick="openEarnModal()" id="earnBtn">💰 फ़ीस व कमाई सेटअप</button>
   </div>
-
   <div class="search-box">
-    <input type="text" id="queryInput" placeholder="पूछें: Zero से डांस कैसे सीखें या JNV/APS टीचर कैसे बनें...">
-    <button class="icon-btn" onclick="startMic()" title="बोलकर पूछें">🎙️</button>
-    <button class="go-btn" id="searchBtn" onclick="handleSearch()">खोजें</button>
+    <input type="text" id="qInput" placeholder="डांस स्टेप, 8-काउंट बीट या स्कूल जॉब पूछें...">
+    <button class="mic-btn" onclick="startMic()" title="बोलकर पूछें">🎙️</button>
+    <button class="go-btn" onclick="askCoach()" id="goBtn">खोजें</button>
   </div>
 </div>
 
-<div class="container">
-
-  <div class="partner-banner">
-    <div class="partner-text">
-      <strong id="partnerHead">🎓 ऑनलाइन डांस क्लास व स्कूल वर्कशॉप बुकिंग</strong>
-      <span id="partnerSub">सीधे मास्टर कोच से बेसिक से प्रो ट्रेनिंग व इंटरव्यू तैयारी</span>
+<div class="wrap">
+  <div class="banner">
+    <div class="banner-txt">
+      <h4 id="banTitle">🎓 ऑनलाइन डांस क्लास व स्कूल वर्कशॉप बुकिंग</h4>
+      <p id="banSub">सीधे मास्टर कोच से बेसिक से प्रो ट्रेनिंग व इंटरव्यू तैयारी</p>
     </div>
-    <button class="partner-btn" id="partnerBtn" onclick="bookSession()">बुक करें ₹199</button>
+    <button class="banner-btn" onclick="bookClass()" id="banBtn">बुक करें ₹199</button>
   </div>
 
-  <div class="answer-card" id="homeSection">
-    <div class="status-row">
-      <span id="statusBadge">⚡ 0.01s LIVE • बोलने वाला डांस व करियर कोच तैयार</span>
-      <span id="locTag">🇮🇳 India &amp; Global</span>
+  <div class="ai-card">
+    <div class="ai-top">
+      <span id="liveBadge">⚡ 0.01s LIVE • बोलने वाला डांस व करियर कोच तैयार</span>
+      <span>🇮🇳 India & Global</span>
     </div>
-    <div class="answer-text" id="answerText">नमस्ते! DanceVerse World Academy में आपका स्वागत है। नीचे किसी भी चैप्टर पर टैप करें—यह ऐप आपको Zero Basic से World Champion डांसर बनने और आर्मी स्कूल (APS), एयरफोर्स स्कूल (AFS), नवोदय (JNV) व केंद्रीय विद्यालय (KVS) में सरकारी डांस टीचर बनने की पूरी जानकारी बोलकर देगा।</div>
-    <div class="action-row">
-      <button class="act-btn btn-speak" id="speakBtn" onclick="speakCurrent()">🔊 ऊँची आवाज़ में सुनें</button>
-      <button class="act-btn btn-stop" id="stopBtn" onclick="stopSpeech()">⏹️ आवाज़ रोकें</button>
-      <a class="act-btn btn-google" id="googleProofBtn" href="https://www.google.com/search?q=DanceVerse+World+Academy+dance+teacher+jobs" target="_blank" rel="noopener">🔍 Google प्रूफ़</a>
-      <a class="act-btn btn-yt" id="ytVideoBtn" href="https://www.youtube.com/results?search_query=basic+to+advanced+dance+tutorial+for+beginners" target="_blank" rel="noopener">▶️ डांस वीडियो देखें</a>
+    <div class="ai-ans" id="ansBox">
+      नमस्ते! DanceVerse World Academy में स्वागत है। नीचे किसी भी चैप्टर पर टैप करें—मैं शून्य (Zero) से World #1 डांसर बनने और आर्मी (APS), एयरफोर्स (AFS), नवोदय (JNV) व केंद्रीय विद्यालय (KVS) में डांस टीचर नौकरी पाने का पूरा रास्ता बोलकर बताऊँगा।
+    </div>
+    <div class="ai-btns">
+      <button class="btn-speak" onclick="speakNow()" id="speakBtn">🔊 ऊँची आवाज़ में सुनें</button>
+      <button class="btn-stop" onclick="stopVoice()" id="stopBtn">⏹️ आवाज़ रोकें</button>
+      <a class="btn-proof" id="googleProofLink" href="https://www.google.com/search?q=Dance+Teacher+Jobs+APS+AFS+JNV+KVS+eligibility" target="_blank">🔍 Google प्रूफ़</a>
+      <a class="btn-yt" id="ytProofLink" href="https://www.youtube.com/results?search_query=basic+dance+steps+8+count+tutorial" target="_blank">▶️ डांस वीडियो देखें</a>
     </div>
   </div>
 
-  <div class="section-card" id="studioSection">
-    <div class="section-title" id="studioTitle">🎵 लाइव 8-Count Beat Studio (प्रैक्टिस काउंटर)</div>
+  <div class="sec-card" id="secBeat">
+    <div class="sec-title" id="beatTitle">🎵 लाइव 8-Count Beat Studio (प्रैक्टिस काउंटर)</div>
     <div class="beat-box">
-      <div class="beat-display" id="beatDisplay">1 • 2 • 3 • 4 • 5 • 6 • 7 • 8</div>
-      <div class="beat-btns">
-        <button class="act-btn btn-speak" id="beatSlowBtn" onclick="startBeat(95)">▶️ स्लो प्रैक्टिस (95 BPM)</button>
-        <button class="act-btn btn-google" id="beatFastBtn" onclick="startBeat(122)">⚡ फ़ास्ट बीट (122 BPM)</button>
-        <button class="act-btn btn-stop" id="beatStopBtn" onclick="stopBeat()">⏹️ बीट रोकें</button>
+      <div class="beat-nums" id="beatDisplay">
+        <span id="b1">1</span> • <span id="b2">2</span> • <span id="b3">3</span> • <span id="b4">4</span> • <span id="b5">5</span> • <span id="b6">6</span> • <span id="b7">7</span> • <span id="b8">8</span>
+      </div>
+      <div class="beat-ctrls">
+        <button class="b-btn" style="background:#16a34a" onclick="startBeat(95)" id="slowBeatBtn">▶️ स्लो प्रैक्टिस (95 BPM)</button>
+        <button class="b-btn" style="background:#f59e0b" onclick="startBeat(122)" id="fastBeatBtn">⚡ फ़ास्ट बीट (122 BPM)</button>
+        <button class="b-btn" style="background:#dc2626" onclick="stopBeat()" id="stopBeatBtn">⏹️ बीट रोकें</button>
       </div>
     </div>
   </div>
 
-  <div class="section-card" id="bookSection">
-    <div class="section-title" id="bookTitle">📖 Zero से World #1 डांसर पूरी किताब (10 चैप्टर)</div>
-    <div class="grid-2" id="danceChaptersGrid"></div>
+  <div class="sec-card" id="secBook">
+    <div class="sec-title" id="bookTitle">📘 Zero से World #1 डांसर बुक (10 चैप्टर)</div>
+    <div class="grid" id="bookGrid"></div>
   </div>
 
-  <div class="section-card" id="jobsSection">
-    <div class="section-title" id="jobsTitle">🏫 सरकारी स्कूल टीचर जॉब व डांस कमाई गाइड (6 रास्ते)</div>
-    <div class="grid-2" id="jobsGrid"></div>
+  <div class="sec-card" id="secJobs">
+    <div class="sec-title" id="jobsTitle">🏫 सरकारी व प्राइवेट स्कूल डांस टीचर जॉब गाइड</div>
+    <div class="grid" id="jobsGrid"></div>
   </div>
 
-  <div class="section-card" id="gearSection">
-    <div class="section-title" id="gearTitle">👟 डांस शूज़, स्पीकर व स्टूडियो सामान (असली स्टोर)</div>
-    <div class="grid-2" id="gearGrid"></div>
+  <div class="sec-card" id="secShop">
+    <div class="sec-title" id="shopTitle">👟 डांस शूज़, स्पीकर व प्रैक्टिस सामान (Global Store)</div>
+    <div class="mall-grid" id="mallGrid"></div>
   </div>
-
 </div>
 
 <div class="bottom-nav">
-  <button class="nav-item active" onclick="scrollToId('homeSection', this)"><span>🏠</span><span id="nav1">होम कोच</span></button>
-  <button class="nav-item" onclick="scrollToId('studioSection', this)"><span>🎵</span><span id="nav2">बीट स्टूडियो</span></button>
-  <button class="nav-item" onclick="scrollToId('bookSection', this)"><span>📖</span><span id="nav3">डांस बुक</span></button>
-  <button class="nav-item" onclick="scrollToId('jobsSection', this)"><span>🏫</span><span id="nav4">स्कूल जॉब</span></button>
-  <button class="nav-item" onclick="openEarnModal()"><span>💰</span><span id="nav5">कमाई/फीस</span></button>
+  <button class="nav-item active" onclick="scrollToSec('top')" id="nav1">🏠<span>होम कोच</span></button>
+  <button class="nav-item" onclick="scrollToSec('secBeat')" id="nav2">🎵<span>बीट स्टूडियो</span></button>
+  <button class="nav-item" onclick="scrollToSec('secBook')" id="nav3">📘<span>डांस बुक</span></button>
+  <button class="nav-item" onclick="scrollToSec('secJobs')" id="nav4">🏫<span>स्कूल जॉब</span></button>
+  <button class="nav-item" onclick="openEarnModal()" id="nav5">💰<span>कमाई/फ़ीस</span></button>
 </div>
 
-<div class="modal-bg" id="earnModal">
+<div class="modal" id="earnModal">
   <div class="modal-box">
-    <h3 id="modalHeading">💰 फीस व एफिलिएट कमाई सेटअप</h3>
-    <input type="text" id="upiInput" placeholder="आपकी UPI ID (जैसे dc91deepak@oksbi)">
-    <input type="text" id="tagInput" placeholder="Amazon Affiliate Tag (जैसे priceguard-21)">
-    <input type="text" id="ytLinkInput" placeholder="आपका YouTube / Instagram चैनल लिंक">
-    <div class="modal-actions">
-      <button class="pill-btn" onclick="closeEarnModal()">बंद करें</button>
-      <button class="act-btn btn-speak" onclick="saveEarnSettings()">✅ सेव करें</button>
+    <h3>💰 DanceVerse फ़ीस व कमाई सेटअप</h3>
+    <label>आपकी Google Pay / PhonePe UPI ID</label>
+    <input type="text" id="upiInput" placeholder="dc91deepak@oksbi">
+    <label>Amazon Affiliate Tag (सामान कमीशन)</label>
+    <input type="text" id="affInput" placeholder="priceguard-21">
+    <label>आपका YouTube / Instagram वीडियो लिंक</label>
+    <input type="text" id="ytInput" placeholder="https://youtube.com/@yourchannel">
+    <div class="modal-btns">
+      <button class="save-btn" onclick="saveEarn()">✅ सेव करें</button>
+      <button class="close-btn" onclick="closeEarnModal()">बंद करें</button>
     </div>
   </div>
 </div>
 
 <script>
-let currentLang = 'hi';
-let voiceEnabled = true;
+// Generate high-res International Gold & Electric-Blue Dancer-Globe App Icon dynamically
+function buildInternationalIcon() {
+  const c = document.createElement('canvas');
+  c.width = 512; c.height = 512;
+  const ctx = c.getContext('2d');
+
+  // Deep royal obsidian background
+  const bg = ctx.createLinearGradient(0, 0, 512, 512);
+  bg.addColorStop(0, '#090d16');
+  bg.addColorStop(0.5, '#131c38');
+  bg.addColorStop(1, '#0b1021');
+  ctx.fillStyle = bg;
+  ctx.fillRect(0, 0, 512, 512);
+
+  // Outer subtle gold border
+  ctx.strokeStyle = '#f59e0b';
+  ctx.lineWidth = 10;
+  ctx.strokeRect(18, 18, 476, 476);
+
+  // Glowing Globe Rings
+  ctx.save();
+  ctx.translate(256, 256);
+  ctx.strokeStyle = 'rgba(56, 189, 248, 0.55)';
+  ctx.lineWidth = 6;
+  ctx.beginPath(); ctx.arc(0, 0, 165, 0, Math.PI * 2); ctx.stroke();
+  ctx.beginPath(); ctx.ellipse(0, 0, 85, 165, 0, 0, Math.PI * 2); ctx.stroke();
+  ctx.beginPath(); ctx.ellipse(0, 0, 165, 65, 0, 0, Math.PI * 2); ctx.stroke();
+
+  // Golden Orbit Swoosh
+  const goldGrad = ctx.createLinearGradient(-180, -180, 180, 180);
+  goldGrad.addColorStop(0, '#fde047');
+  goldGrad.addColorStop(0.5, '#f59e0b');
+  goldGrad.addColorStop(1, '#38bdf8');
+  ctx.strokeStyle = goldGrad;
+  ctx.lineWidth = 12;
+  ctx.beginPath();
+  ctx.ellipse(0, 10, 195, 70, -0.45, 0.2, Math.PI * 1.45);
+  ctx.stroke();
+
+  // Dynamic Leaping Dancer Silhouette in Gold-Cyan Glow
+  ctx.shadowColor = '#f59e0b';
+  ctx.shadowBlur = 22;
+  ctx.fillStyle = '#fde047';
+  // Head
+  ctx.beginPath(); ctx.arc(18, -110, 22, 0, Math.PI * 2); ctx.fill();
+  // Body & Leaping Limbs
+  ctx.strokeStyle = '#fde047';
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  ctx.lineWidth = 20;
+  ctx.beginPath();
+  ctx.moveTo(10, -82); ctx.lineTo(-10, 5); // torso
+  ctx.moveTo(4, -68); ctx.lineTo(105, -135); // raised right arm
+  ctx.moveTo(4, -68); ctx.lineTo(-115, -35); // extended left arm
+  ctx.moveTo(-10, 5); ctx.lineTo(95, 95); // forward leaping leg
+  ctx.moveTo(-10, 5); ctx.lineTo(-95, 115); // trailing leg
+  ctx.stroke();
+  ctx.restore();
+
+  const dataUrl = c.toDataURL('image/png');
+  document.getElementById('headerLogo').src = dataUrl;
+  document.getElementById('dynamic-icon').href = dataUrl;
+  document.getElementById('apple-icon').href = dataUrl;
+
+  const manifest = {
+    name: "DanceVerse World Academy",
+    short_name: "DanceVerse",
+    start_url: "./",
+    display: "standalone",
+    background_color: "#0b1021",
+    theme_color: "#0b1021",
+    icons: [{ src: dataUrl, sizes: "512x512", type: "image/png" }]
+  };
+  const blob = new Blob([JSON.stringify(manifest)], {type: 'application/json'});
+  document.getElementById('app-manifest').href = URL.createObjectURL(blob);
+}
+buildInternationalIcon();
+
+// Smooth Continuous Ticker
+let tx = 0;
+function runTicker() {
+  const el = document.getElementById('tickerTrack');
+  tx -= 1.1;
+  if (Math.abs(tx) >= el.scrollWidth / 2) tx = 0;
+  el.style.transform = `translateX(${tx}px)`;
+  requestAnimationFrame(runTicker);
+}
+requestAnimationFrame(runTicker);
+
+let curLang = 'hi';
+let voiceOn = true;
 let beatTimer = null;
-let beatCount = 0;
+let curBeat = 0;
 
-let savedUpi = localStorage.getItem('dv_upi') || 'dc91deepak@oksbi';
-let savedTag = localStorage.getItem('dv_tag') || 'priceguard-21';
-let savedYt = localStorage.getItem('dv_yt') || 'https://www.youtube.com/results?search_query=basic+to+advanced+dance+tutorial';
-
-const chaptersData = [
+const bookChapters = [
   {
-    hi: ["1. रिदम व 8-काउंट बीट", "संगीत की ताल और 1 से 8 गिनती समझना"],
-    pa: ["1. ਰਿਦਮ ਤੇ 8-ਕਾਊਂਟ ਬੀਟ", "ਸੰਗੀਤ ਦੀ ਤਾਲ ਅਤੇ 1 ਤੋਂ 8 ਗਿਣਤੀ ਸਮਝਣਾ"],
-    en: ["1. Rhythm & 8-Count Beat", "Understanding music tempo and 1-8 counts"],
-    ans: {
-      hi: "चैप्टर 1 (रिदम व 8-काउंट बीट): हर गाने में 8 गिनतियों का एक चक्र होता है। रोज़ 15 मिनट ताली बजाकर 1-2-3-4-5-6-7-8 गिनें और हर नंबर पर पैर रखें। यही वर्ल्ड नंबर-1 डांसर बनने की पहली नींव है।",
-      pa: "ਚੈਪਟਰ 1 (ਰਿਦਮ ਤੇ 8-ਕਾਊਂਟ ਬੀਟ): ਹਰ ਗਾਣੇ ਵਿੱਚ 8 ਗਿਣਤੀਆਂ ਦਾ ਇੱਕ ਚੱਕਰ ਹੁੰਦਾ ਹੈ। ਰੋਜ਼ 15 ਮਿੰਟ ਤਾੜੀ ਵਜਾ ਕੇ 1-2-3-4-5-6-7-8 ਗਿਣੋ ਅਤੇ ਹਰ ਨੰਬਰ 'ਤੇ ਪੈਰ ਰੱਖੋ। ਇਹੀ ਵਰਲਡ ਨੰਬਰ-1 ਡਾਂਸਰ ਬਣਨ ਦੀ ਪਹਿਲੀ ਨੀਂਹ ਹੈ।",
-      en: "Chapter 1 (Rhythm & 8-Count Beat): Every song follows an 8-count cycle. Practice clapping and stepping on 1 to 8 for 15 minutes daily. This is the core foundation of every world-class dancer."
-    },
-    yt: "8 count rhythm dance basics for beginners"
+    hi: ["1. रिदम व 8-काउंट बीट", "शून्य से शुरुआत: संगीत की 1 से 8 बीट पहचानना"],
+    pa: ["1. ਰਿਦਮ ਤੇ 8-ਕਾਊਂਟ ਬੀਟ", "ਜ਼ੀਰੋ ਤੋਂ ਸ਼ੁਰੂਆਤ: ਸੰਗੀਤ ਦੀ 1 ਤੋਂ 8 ਬੀਟ ਪਛਾਣਨਾ"],
+    en: ["1. Rhythm & 8-Count Beat", "Zero Start: Counting 1 to 8 musical beats"],
+    ans_hi: "चैप्टर 1 (रिदम व 8-काउंट बीट): डांस की पहली सीढ़ी 1 से 8 तक की गिनती को संगीत की थाप के साथ पकड़ना है। रोज़ 15 मिनट ताली बजाकर 1-2-3-4-5-6-7-8 का अभ्यास करें।",
+    ans_pa: "ਚੈਪਟਰ 1 (ਰਿਦਮ ਤੇ 8-ਕਾਊਂਟ ਬੀਟ): ਡਾਂਸ ਦੀ ਪਹਿਲੀ ਪੌੜੀ 1 ਤੋਂ 8 ਤੱਕ ਦੀ ਗਿਣਤੀ ਨੂੰ ਸੰਗੀਤ ਦੀ ਤਾਲ ਨਾਲ ਫੜਨਾ ਹੈ। ਰੋਜ਼ 15 ਮਿੰਟ ਤਾੜੀ ਮਾਰ ਕੇ 1-2-3-4-5-6-7-8 ਦਾ ਅਭਿਆਸ ਕਰੋ।",
+    ans_en: "Chapter 1 (Rhythm & 8-Count Beat): The foundation of dance is locking your body to 1 through 8 musical counts. Clap and count 1-2-3-4-5-6-7-8 for 15 minutes daily.",
+    q: "8 count dance rhythm basics for beginners"
   },
   {
-    hi: ["2. बॉडी आइसोलेशन", "सिर, कंधे, चेस्ट और कमर का नियंत्रण"],
-    pa: ["2. ਬਾਡੀ ਆਈਸੋਲੇਸ਼ਨ", "ਸਿਰ, ਮੋਢੇ, ਛਾਤੀ ਅਤੇ ਲੱਕ ਦਾ ਕੰਟਰੋਲ"],
-    en: ["2. Body Isolation", "Control over head, shoulders, chest & hips"],
-    ans: {
-      hi: "चैप्टर 2 (बॉडी आइसोलेशन): जब शरीर का एक हिस्सा हिले तो बाकी शरीर स्थिर रहे। आईने के सामने खड़े होकर पहले सिर, फिर कंधे, फिर चेस्ट और कमर को अलग-अलग चलाएं। इससे डांस में सफ़ाई और जादू आता है।",
-      pa: "ਚੈਪਟਰ 2 (ਬਾਡੀ ਆਈਸੋਲੇਸ਼ਨ): ਜਦੋਂ ਸਰੀਰ ਦਾ ਇੱਕ ਹਿੱਸਾ ਹਿੱਲੇ ਤਾਂ ਬਾਕੀ ਸਰੀਰ ਸਥਿਰ ਰਹੇ। ਸ਼ੀਸ਼ੇ ਸਾਹਮਣੇ ਖੜ੍ਹੇ ਹੋ ਕੇ ਪਹਿਲਾਂ ਸਿਰ, ਫਿਰ ਮੋਢੇ, ਛਾਤੀ ਅਤੇ ਲੱਕ ਨੂੰ ਵੱਖ-ਵੱਖ ਚਲਾਓ। ਇਸ ਨਾਲ ਡਾਂਸ ਵਿੱਚ ਸਫ਼ਾਈ ਆਉਂਦੀ ਹੈ।",
-      en: "Chapter 2 (Body Isolation): Move one body part while keeping the rest still. Practice head, shoulder, chest, and hip isolations in front of a mirror for clean movement."
-    },
-    yt: "body isolation dance tutorial step by step"
+    hi: ["2. बॉडी आइसोलेशन", "सिर, कंधे, चेस्ट और कमर को अलग-अलग चलाना"],
+    pa: ["2. ਬਾਡੀ ਆਈਸੋਲੇਸ਼ਨ", "ਸਿਰ, ਮੋਢੇ, ਛਾਤੀ ਤੇ ਲੱਕ ਨੂੰ ਵੱਖ-ਵੱਖ ਚਲਾਉਣਾ"],
+    en: ["2. Body Isolation", "Moving head, shoulders, chest & hips independently"],
+    ans_hi: "चैप्टर 2 (बॉडी आइसोलेशन): प्रोफेशनल डांसर बनने के लिए शरीर के हर हिस्से—सिर, कंधे, चेस्ट पॉप और हिप्स को बिना बाकी शरीर हिलाए अलग से चलाना सीखें।",
+    ans_pa: "ਚੈਪਟਰ 2 (ਬਾਡੀ ਆਈਸੋਲੇਸ਼ਨ): ਪ੍ਰੋਫੈਸ਼ਨਲ ਡਾਂਸਰ ਬਣਨ ਲਈ ਸਰੀਰ ਦੇ ਹਰ ਹਿੱਸੇ—ਸਿਰ, ਮੋਢੇ, ਛਾਤੀ ਅਤੇ ਲੱਕ ਨੂੰ ਵੱਖਰੇ ਤੌਰ 'ਤੇ ਚਲਾਉਣਾ ਸਿੱਖੋ।",
+    ans_en: "Chapter 2 (Body Isolation): Practice moving your head, shoulders, ribcage, and hips separately in front of a mirror for clean control.",
+    q: "dance body isolation exercises tutorial"
   },
   {
-    hi: ["3. बेसिक फुटवर्क व बैलेंस", "पैर की चाल और शरीर का संतुलन"],
-    pa: ["3. ਬੇਸਿਕ ਫੁੱਟਵਰਕ ਤੇ ਬੈਲੈਂਸ", "ਪੈਰਾਂ ਦੀ ਚਾਲ ਅਤੇ ਸਰੀਰ ਦਾ ਸੰਤੁਲਨ"],
-    en: ["3. Basic Footwork & Balance", "Foot movements and body weight transfer"],
-    ans: {
-      hi: "चैप्टर 3 (बेसिक फुटवर्क): स्टेप-टच, ग्रेपवाइन, बॉक्स स्टेप और हील-टो की प्रैक्टिस करें। घुटनों को हल्का मोड़कर (Bounce) रखें ताकि पैर बिजली की तरह तेज़ चलें और संतुलन कभी न बिगड़े।",
-      pa: "ਚੈਪਟਰ 3 (ਬੇਸਿਕ ਫੁੱਟਵਰਕ): ਸਟੈਪ-ਟੱਚ, ਬਾਕਸ ਸਟੈਪ ਅਤੇ ਹੀਲ-ਟੋ ਦੀ ਪ੍ਰੈਕਟਿਸ ਕਰੋ। ਗੋਡਿਆਂ ਨੂੰ ਹਲਕਾ ਮੋੜ ਕੇ ਰੱਖੋ ਤਾਂ ਜੋ ਪੈਰ ਤੇਜ਼ ਚੱਲਣ ਅਤੇ ਸੰਤੁਲਨ ਕਦੇ ਨਾ ਵਿਗੜੇ।",
-      en: "Chapter 3 (Basic Footwork): Master step-touch, box step, and heel-toe transitions. Keep your knees slightly bent for bounce and quick weight transfer."
-    },
-    yt: "basic dance footwork for beginners tutorial"
+    hi: ["3. बेसिक फुटवर्क व बैलेंस", "पैर के स्टेप्स, ग्रूव और शरीर का संतुलन"],
+    pa: ["3. ਬੇਸਿਕ ਫੁੱਟਵਰਕ ਤੇ ਬੈਲੇਂਸ", "ਪੈਰਾਂ ਦੇ ਸਟੈੱਪ, ਗਰੂਵ ਅਤੇ ਸਰੀਰ ਦਾ ਸੰਤੁਲਨ"],
+    en: ["3. Basic Footwork & Balance", "Foot steps, bounce groove & core stability"],
+    ans_hi: "चैप्टर 3 (बेसिक फुटवर्क): घुटनों को हल्का लचीला (Bounce) रखें और स्टेप-टच, ग्रेपवाइन व बॉक्स स्टेप का अभ्यास करें। बैलेंस ही तेज डांस की जान है।",
+    ans_pa: "ਚੈਪਟਰ 3 (ਬੇਸਿਕ ਫੁੱਟਵਰਕ): ਗੋਡਿਆਂ ਨੂੰ ਹਲਕਾ ਲਚਕੀਲਾ ਰੱਖੋ ਅਤੇ ਸਟੈੱਪ-ਟੱਚ ਤੇ ਬਾਕਸ ਸਟੈੱਪ ਦਾ ਅਭਿਆਸ ਕਰੋ। ਸੰਤੁਲਨ ਹੀ ਤੇਜ਼ ਡਾਂਸ ਦੀ ਜਾਨ ਹੈ।",
+    ans_en: "Chapter 3 (Basic Footwork): Keep knees soft with a natural groove bounce while mastering step-touch, grapevine, and box steps.",
+    q: "basic dance footwork steps for beginners"
   },
   {
-    hi: ["4. हिप-हॉप और फ्रीस्टाइल", "ग्रूव, पॉपिंग और मॉडर्न स्ट्रीट डांस"],
-    pa: ["4. ਹਿੱਪ-ਹੌਪ ਤੇ ਫ੍ਰੀਸਟਾਈਲ", "ਗਰੂਵ, ਪੌਪਿੰਗ ਅਤੇ ਮਾਡਰਨ ਸਟ੍ਰੀਟ ਡਾਂਸ"],
-    en: ["4. Hip-Hop & Freestyle", "Groove, popping and modern street styles"],
-    ans: {
-      hi: "चैप्टर 4 (हिप-हॉप व फ्रीस्टाइल): हिप-हॉप की जान 'बाउंस' और 'रॉक' है। संगीत को महसूस करके बिना रटे अपने मन से नए मूव्स निकालना ही फ्रीस्टाइल है, जो आपको भीड़ से अलग बनाता है।",
-      pa: "ਚੈਪਟਰ 4 (ਹਿੱਪ-ਹੌਪ ਤੇ ਫ੍ਰੀਸਟਾਈਲ): ਹਿੱਪ-ਹੌਪ ਦੀ ਜਾਨ 'ਬਾਊਂਸ' ਅਤੇ 'ਰੌਕ' ਹੈ। ਸੰਗੀਤ ਨੂੰ ਮਹਿਸੂਸ ਕਰਕੇ ਬਿਨਾਂ ਰੱਟੇ ਆਪਣੇ ਮਨ ਤੋਂ ਨਵੇਂ ਮੂਵਜ਼ ਕੱਢਣਾ ਹੀ ਫ੍ਰੀਸਟਾਈਲ ਹੈ।",
-      en: "Chapter 4 (Hip-Hop & Freestyle): Hip-hop relies on bounce and rock. Freestyle means letting the music guide spontaneous, unscripted moves."
-    },
-    yt: "hip hop basic grooves for beginners"
+    hi: ["4. हिप-हॉप व फ्रीस्टाइल", "बाउंस, रॉक, पॉपिंग और अपना स्टाइल बनाना"],
+    pa: ["4. ਹਿੱਪ-ਹੌਪ ਤੇ ਫ੍ਰੀਸਟਾਈਲ", "ਬਾਊਂਸ, ਰੌਕ, ਪੌਪਿੰਗ ਅਤੇ ਆਪਣਾ ਸਟਾਈਲ ਬਣਾਉਣਾ"],
+    en: ["4. Hip-Hop & Freestyle", "Bounce, rock, popping & developing own flow"],
+    ans_hi: "चैप्टर 4 (हिप-हॉप व फ्रीस्टाइल): किसी भी गाने की बीट पर बिना रटे अपने मन से स्टेप निकालना फ्रीस्टाइल है। रोज़ अलग-अलग धुनों पर 10 मिनट फ्रीस्टाइल करें।",
+    ans_pa: "ਚੈਪਟਰ 4 (ਹਿੱਪ-ਹੌਪ ਤੇ ਫ੍ਰੀਸਟਾਈਲ): ਕਿਸੇ ਵੀ ਗੀਤ ਦੀ ਬੀਟ 'ਤੇ ਬਿਨਾਂ ਰਟੇ ਆਪਣੇ ਮਨੋਂ ਸਟੈੱਪ ਕੱਢਣਾ ਫ੍ਰੀਸਟਾਈਲ ਹੈ। ਰੋਜ਼ 10 ਮਿੰਟ ਅਭਿਆਸ ਕਰੋ।",
+    ans_en: "Chapter 4 (Hip-Hop & Freestyle): Master the hip-hop bounce and practice 10 minutes of pure unscripted freestyle daily.",
+    q: "hip hop freestyle dance foundation tutorial"
   },
   {
-    hi: ["5. भांगड़ा व भारतीय लोक नृत्य", "ऊर्जा, जंप और देसी ताल की ताक़त"],
-    pa: ["5. ਭੰਗੜਾ ਤੇ ਭਾਰਤੀ ਲੋਕ ਨਾਚ", "ਊਰਜਾ, ਜੰਪ ਅਤੇ ਦੇਸੀ ਤਾਲ ਦੀ ਤਾਕਤ"],
-    en: ["5. Bhangra & Indian Folk", "High energy, jumps and traditional grace"],
-    ans: {
-      hi: "चैप्टर 5 (भांगड़ा व लोक नृत्य): भांगड़ा दुनिया का सबसे ऊर्जावान डांस है। कंधों की उछाल, सिंगल-डबल धमाल और चेहरे की मुस्कान किसी भी राष्ट्रीय या अंतर्राष्ट्रीय मंच पर जजों का दिल जीत लेती है।",
-      pa: "ਚੈਪਟਰ 5 (ਭੰਗੜਾ ਤੇ ਲੋਕ ਨਾਚ): ਭੰਗੜਾ ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਊਰਜਾਵਾਨ ਡਾਂਸ ਹੈ। ਮੋਢਿਆਂ ਦੀ ਉਛਾਲ, ਸਿੰਗਲ-ਡਬਲ ਧਮਾਲ ਅਤੇ ਚਿਹਰੇ ਦੀ ਮੁਸਕਾਨ ਹਰ ਮੰਚ 'ਤੇ ਜੱਜਾਂ ਦਾ ਦਿਲ ਜਿੱਤ ਲੈਂਦੀ ਹੈ।",
-      en: "Chapter 5 (Bhangra & Indian Folk): Bhangra brings unmatched stamina, shoulder bounce, and joyful expressions that captivate global judges."
-    },
-    yt: "bhangra basic steps tutorial for beginners"
+    hi: ["5. भांगड़ा व भारतीय लोक नृत्य", "ऊर्जा, कंधों की थाप और पारंपरिक कदम"],
+    pa: ["5. ਭੰਗੜਾ ਤੇ ਲੋਕ ਨਾਚ", "ਊਰਜਾ, ਮੋਢਿਆਂ ਦੀ ਥਾਪ ਅਤੇ ਰਵਾਇਤੀ ਕਦਮ"],
+    en: ["5. Bhangra & Indian Folk", "High energy, shoulder bounce & folk steps"],
+    ans_hi: "चैप्टर 5 (भांगड़ा व लोक नृत्य): भांगड़ा दुनिया में सबसे ज़्यादा पसंद किया जाने वाला ऊर्जावान डांस है। धमाल, झूमर, सिंगल-डबल और कंधों की रिदम पर महारत हासिल करें।",
+    ans_pa: "ਚੈਪਟਰ 5 (ਭੰਗੜਾ ਤੇ ਲੋਕ ਨਾਚ): ਭੰਗੜਾ ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਊਰਜਾਵਾਨ ਨਾਚ ਹੈ। ਧਮਾਲ, ਝੂਮਰ ਅਤੇ ਮੋਢਿਆਂ ਦੀ ਤਾਲ 'ਤੇ ਮੁਹਾਰਤ ਹਾਸਲ ਕਰੋ।",
+    ans_en: "Chapter 5 (Bhangra & Folk): Master Dhamaal, Jhumar, and energetic shoulder rhythm—essential for stage shows and school competitions.",
+    q: "basic bhangra steps tutorial for beginners"
   },
   {
-    hi: ["6. कंटेम्परेरी व एक्स्प्रेशन", "चेहरे के भाव और कहानी कहना"],
-    pa: ["6. ਕੰਟੈਂਪਰੇਰੀ ਤੇ ਐਕਸਪ੍ਰੈਸ਼ਨ", "ਚਿਹਰੇ ਦੇ ਹਾਵ-ਭਾਵ ਅਤੇ ਕਹਾਣੀ ਕਹਿਣਾ"],
-    en: ["6. Contemporary & Expressions", "Facial expressions and emotional storytelling"],
-    ans: {
-      hi: "चैप्टर 6 (कंटेम्परेरी व एक्स्प्रेशन): बिना बोले अपनी आँखों और हाथों से गाने की कहानी दिखाना असली कला है। फ्लोर-वर्क, स्पिन (चक्कर) और लिरिकल मूवमेंट का अभ्यास करें।",
-      pa: "ਚੈਪਟਰ 6 (ਕੰਟੈਂਪਰੇਰੀ ਤੇ ਐਕਸਪ੍ਰੈਸ਼ਨ): ਬਿਨਾਂ ਬੋਲੇ ਆਪਣੀਆਂ ਅੱਖਾਂ ਅਤੇ ਹੱਥਾਂ ਨਾਲ ਗਾਣੇ ਦੀ ਕਹਾਣੀ ਦਿਖਾਉਣਾ ਅਸਲੀ ਕਲਾ ਹੈ। ਫਲੋਰ-ਵਰਕ ਅਤੇ ਸਪਿਨ ਦਾ ਅਭਿਆਸ ਕਰੋ।",
-      en: "Chapter 6 (Contemporary & Expressions): Tell a story through your eyes and fluid transitions. Practice turns, floor-work, and emotional connection."
-    },
-    yt: "contemporary dance basics and expressions"
+    hi: ["6. कंटेम्परेरी व एक्स्प्रेशन", "चेहरे के भाव (नवरस) और लचीलापन"],
+    pa: ["6. ਕੰਟੈਂਪਰੇਰੀ ਤੇ ਐਕਸਪ੍ਰੈਸ਼ਨ", "ਚਿਹਰੇ ਦੇ ਭਾਵ (ਨਵਰਸ) ਅਤੇ ਲਚਕੀਲਾਪਣ"],
+    en: ["6. Contemporary & Expression", "Facial storytelling (Navarasa) & fluid flow"],
+    ans_hi: "चैप्टर 6 (एक्स्प्रेशन व कंटेम्परेरी): केवल हाथ-पैर हिलाना डांस नहीं है—आँखों और चेहरे से गीत की कहानी दिखाना ही आपको भीड़ से अलग सुपरस्टार बनाता है।",
+    ans_pa: "ਚੈਪਟਰ 6 (ਐਕਸਪ੍ਰੈਸ਼ਨ ਤੇ ਕੰਟੈਂਪਰੇਰੀ): ਸਿਰਫ਼ ਹੱਥ-ਪੈਰ ਹਿਲਾਉਣਾ ਡਾਂਸ ਨਹੀਂ—ਅੱਖਾਂ ਤੇ ਚਿਹਰੇ ਨਾਲ ਗੀਤ ਦੀ ਕਹਾਣੀ ਦਿਖਾਉਣਾ ਹੀ ਤੁਹਾਨੂੰ ਸੁਪਰਸਟਾਰ ਬਣਾਉਂਦਾ ਹੈ।",
+    ans_en: "Chapter 6 (Contemporary & Expression): True artistry comes from facial emotion (Navarasa) and smooth floor transitions.",
+    q: "contemporary dance basics and facial expressions"
   },
   {
-    hi: ["7. स्टैमिना व फ्लेक्सिबिलिटी", "शरीर को लचीला और ताक़तवर बनाना"],
-    pa: ["7. ਸਟੈਮਿਨਾ ਤੇ ਫਲੈਕਸੀਬਿਲਿਟੀ", "ਸਰੀਰ ਨੂੰ ਲਚਕੀਲਾ ਅਤੇ ਤਾਕਤਵਰ ਬਣਾਉਣਾ"],
-    en: ["7. Stamina & Flexibility", "Building endurance, stretches and splits"],
-    ans: {
-      hi: "चैप्टर 7 (स्टैमिना व फ्लेक्सिबिलिटी): वर्ल्ड चैंपियन डांसर 3 मिनट तक बिना थके नाचता है। रोज़ 15 मिनट वार्म-अप, रस्सी कूद, प्लैंक और स्ट्रेचिंग करें ताकि चोट न लगे और शरीर रबर जैसा लचीला बने।",
-      pa: "ਚੈਪਟਰ 7 (ਸਟੈਮਿਨਾ ਤੇ ਫਲੈਕਸੀਬਿਲਿਟੀ): ਵਰਲਡ ਚੈਂਪੀਅਨ ਡਾਂਸਰ 3 ਮਿੰਟ ਤੱਕ ਬਿਨਾਂ ਥੱਕੇ ਨੱਚਦਾ ਹੈ। ਰੋਜ਼ 15 ਮਿੰਟ ਵਾਰਮ-ਅੱਪ, ਰੱਸੀ ਕੁੱਦ ਅਤੇ ਸਟ੍ਰੈਚਿੰਗ ਕਰੋ।",
-      en: "Chapter 7 (Stamina & Flexibility): Perform 15 minutes of warm-up, jump rope, planks, and stretching daily to dance effortlessly without fatigue."
-    },
-    yt: "dance flexibility and stamina workout at home"
+    hi: ["7. स्टैमिना व फ्लेक्सिबिलिटी", "बिना थके 5 मिनट नाचने की फिटनेस"],
+    pa: ["7. ਸਟੈਮਿਨਾ ਤੇ ਫਲੈਕਸੀਬਿਲਿਟੀ", "ਬਿਨਾਂ ਥੱਕੇ 5 ਮਿੰਟ ਨੱਚਣ ਦੀ ਫਿਟਨੈੱਸ"],
+    en: ["7. Stamina & Flexibility", "Endurance & stretching to dance without fatigue"],
+    ans_hi: "चैप्टर 7 (स्टैमिना व फ्लेक्सिबिलिटी): डांस से पहले 10 मिनट वार्म-अप और बाद में स्ट्रेचिंग ज़रूर करें। रस्सी कूदना और प्लैंक करने से स्टेज पर सांस नहीं फूलती।",
+    ans_pa: "ਚੈਪਟਰ 7 (ਸਟੈਮਿਨਾ ਤੇ ਫਲੈਕਸੀਬਿਲਿਟੀ): ਡਾਂਸ ਤੋਂ ਪਹਿਲਾਂ 10 ਮਿੰਟ ਵਾਰਮ-ਅੱਪ ਤੇ ਬਾਅਦ ਵਿੱਚ ਸਟ੍ਰੈਚਿੰਗ ਜ਼ਰੂਰ ਕਰੋ। ਇਸ ਨਾਲ ਸਟੇਜ 'ਤੇ ਸਾਹ ਨਹੀਂ ਫੁੱਲਦਾ।",
+    ans_en: "Chapter 7 (Stamina & Flexibility): Warm up 10 minutes before dancing, stretch daily, and build core stamina with planks and skipping.",
+    q: "dancer stamina and flexibility workout routine"
   },
   {
-    hi: ["8. कोरियोग्राफी कैसे बनाएं", "खुद के नए डांस स्टेप्स तैयार करना"],
-    pa: ["8. ਕੋਰੀਓਗ੍ਰਾਫੀ ਕਿਵੇਂ ਬਣਾਈਏ", "ਖੁਦ ਦੇ ਨਵੇਂ ਡਾਂਸ ਸਟੈਪਸ ਤਿਆਰ ਕਰਨਾ"],
-    en: ["8. How to Choreograph", "Creating original routines to any song"],
-    ans: {
-      hi: "चैप्टर 8 (कोरियोग्राफी कला): गाने के बोल (Lyrics), बीट और बैकग्राउंड म्यूज़िक को 8-8 काउंट के हिस्सों में बाँटें। शुरुआत दमदार रखें, बीच में कहानी और अंत में यादगार फ़ाइनल पोज़ दें।",
-      pa: "ਚੈਪਟਰ 8 (ਕੋਰੀਓਗ੍ਰਾਫੀ ਕਲਾ): ਗਾਣੇ ਦੇ ਬੋਲ ਅਤੇ ਬੀਟ ਨੂੰ 8-8 ਕਾਊਂਟ ਦੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ। ਸ਼ੁਰੂਆਤ ਦਮਦਾਰ ਰੱਖੋ ਅਤੇ ਅੰਤ ਵਿੱਚ ਯਾਦਗਾਰ ਪੋਜ਼ ਦਿਓ।",
-      en: "Chapter 8 (Choreography): Break songs into 8-count phrases matching lyrics and beats. Start strong, build dynamics, and finish with a memorable pose."
-    },
-    yt: "how to choreograph a dance step by step"
+    hi: ["8. कोरियोग्राफी बनाना सीखें", "गाने के बोल और म्यूज़िक पर स्टेप जोड़ना"],
+    pa: ["8. ਕੋਰੀਓਗ੍ਰਾਫੀ ਬਣਾਉਣਾ ਸਿੱਖੋ", "ਗੀਤ ਦੇ ਬੋਲ ਅਤੇ ਸੰਗੀਤ 'ਤੇ ਸਟੈੱਪ ਜੋੜਨਾ"],
+    en: ["8. Choreography Creation", "Designing routines to lyrics & musical beats"],
+    ans_hi: "चैप्टर 8 (कोरियोग्राफी): गाने को 8-8 काउंट के हिस्सों में बाँटें। कुछ स्टेप गीत के शब्दों (Lyrics) पर और कुछ ड्रम/म्यूज़िक बीट पर रखें।",
+    ans_pa: "ਚੈਪਟਰ 8 (ਕੋਰੀਓਗ੍ਰਾਫੀ): ਗੀਤ ਨੂੰ 8-8 ਕਾਊਂਟ ਦੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੋ। ਕੁਝ ਸਟੈੱਪ ਬੋਲਾਂ 'ਤੇ ਅਤੇ ਕੁਝ ਮਿਊਜ਼ਿਕ ਬੀਟ 'ਤੇ ਬਣਾਓ।",
+    ans_en: "Chapter 8 (Choreography): Break songs into 8-count phrases, blending lyrical storytelling with sharp musical accents.",
+    q: "how to choreograph a dance step by step"
   },
   {
-    hi: ["9. डांस बैटल व ऑडिशन", "टीवी शो और वर्ल्ड स्टेज जीतने के राज़"],
-    pa: ["9. ਡਾਂਸ ਬੈਟਲ ਤੇ ਆਡੀਸ਼ਨ", "ਟੀਵੀ ਸ਼ੋਅ ਅਤੇ ਵਰਲਡ ਸਟੇਜ ਜਿੱਤਣ ਦੇ ਰਾਜ਼"],
-    en: ["9. Dance Battles & Auditions", "Winning TV shows and world championships"],
-    ans: {
-      hi: "चैप्टर 9 (डांस बैटल व ऑडिशन): ऑडिशन के पहले 15 सेकंड में अपना सबसे बेस्ट मूव दिखाएं। जजों से आँख मिलाकर परफॉर्म करें और अपने मोबाइल से वीडियो बनाकर रोज़ अपनी गलतियाँ सुधारें।",
-      pa: "ਚੈਪਟਰ 9 (ਡਾਂਸ ਬੈਟਲ ਤੇ ਆਡੀਸ਼ਨ): ਆਡੀਸ਼ਨ ਦੇ ਪਹਿਲੇ 15 ਸੈਕਿੰਡ ਵਿੱਚ ਆਪਣਾ ਸਭ ਤੋਂ ਬੈਸਟ ਮੂਵ ਦਿਖਾਓ। ਜੱਜਾਂ ਨਾਲ ਅੱਖ ਮਿਲਾ ਕੇ ਪਰਫਾਰਮ ਕਰੋ ਅਤੇ ਵੀਡੀਓ ਬਣਾ ਕੇ ਗਲਤੀਆਂ ਸੁਧਾਰੋ।",
-      en: "Chapter 9 (Battles & Auditions): Deliver your signature move in the first 15 seconds. Maintain eye contact with judges and review your recorded rehearsals."
-    },
-    yt: "how to win dance auditions and battles tips"
+    hi: ["9. डांस बैटल व TV ऑडिशन", "प्रतियोगिता और ऑडिशन जीतने की रणनीति"],
+    pa: ["9. ਡਾਂਸ ਬੈਟਲ ਤੇ TV ਆਡੀਸ਼ਨ", "ਮੁਕਾਬਲੇ ਅਤੇ ਆਡੀਸ਼ਨ ਜਿੱਤਣ ਦੀ ਰਣਨੀਤੀ"],
+    en: ["9. Dance Battle & Auditions", "Winning TV shows & live stage competitions"],
+    ans_hi: "चैप्टर 9 (ऑडिशन व बैटल): ऑडिशन के पहले 15 सेकंड में अपना सबसे दमदार मूव दिखाएं, जजों से नज़रें मिलाएं और अंत में एक साफ़ और आत्मविश्वास भरा पोज़ दें।",
+    ans_pa: "ਚੈਪਟਰ 9 (ਆਡੀਸ਼ਨ ਤੇ ਬੈਟਲ): ਆਡੀਸ਼ਨ ਦੇ ਪਹਿਲੇ 15 ਸੈਕਿੰਡ ਵਿੱਚ ਆਪਣਾ ਸਭ ਤੋਂ ਦਮਦਾਰ ਮੂਵ ਦਿਖਾਓ ਅਤੇ ਅੰਤ ਵਿੱਚ ਆਤਮ-ਵਿਸ਼ਵਾਸ ਭਰਿਆ ਪੋਜ਼ ਦਿਓ।",
+    ans_en: "Chapter 9 (Auditions & Battles): Hit your strongest signature move in the first 15 seconds, maintain eye contact with judges, and finish clean.",
+    q: "how to pass dance audition tips"
   },
   {
-    hi: ["10. World #1 माइंडसेट", "रोज़ाना अनुशासन और ग्लोबल पहचान"],
-    pa: ["10. World #1 ਮਾਈਂਡਸੈੱਟ", "ਰੋਜ਼ਾਨਾ ਅਨੁਸ਼ਾਸਨ ਅਤੇ ਗਲੋਬਲ ਪਹਿਚਾਣ"],
-    en: ["10. World #1 Mindset", "Daily discipline and building global fame"],
-    ans: {
-      hi: "चैप्टर 10 (World #1 माइंडसेट): दुनिया का नंबर-1 डांसर प्रतिभा से नहीं, बल्कि रोज़ बिना नागा अभ्यास करने से बनता है। अपने प्रैक्टिस वीडियो नियमित रूप से सोशल मीडिया पर डालें और खुद पर अटूट विश्वास रखें।",
-      pa: "ਚੈਪਟਰ 10 (World #1 ਮਾਈਂਡਸੈੱਟ): ਦੁਨੀਆ ਦਾ ਨੰਬਰ-1 ਡਾਂਸਰ ਪ੍ਰਤਿਭਾ ਨਾਲ ਨਹੀਂ, ਸਗੋਂ ਰੋਜ਼ ਅਭਿਆਸ ਕਰਨ ਨਾਲ ਬਣਦਾ ਹੈ। ਆਪਣੇ ਪ੍ਰੈਕਟਿਸ ਵੀਡੀਓ ਨਿਯਮਿਤ ਤੌਰ 'ਤੇ ਸਾਂਝੇ ਕਰੋ।",
-      en: "Chapter 10 (World #1 Mindset): Consistent daily practice beats talent alone. Record your progress, share globally, and never stop evolving."
-    },
-    yt: "world championship dance motivation and training"
+    hi: ["10. World #1 चैंपियन माइंडसेट", "रोज़ का अनुशासन और अंतर्राष्ट्रीय स्तर"],
+    pa: ["10. World #1 ਚੈਂਪੀਅਨ ਮਾਈਂਡਸੈੱਟ", "ਰੋਜ਼ਾਨਾ ਅਨੁਸ਼ਾਸਨ ਅਤੇ ਅੰਤਰਰਾਸ਼ਟਰੀ ਪੱਧਰ"],
+    en: ["10. World #1 Mindset", "Daily discipline to reach international stage"],
+    ans_hi: "चैप्टर 10 (World #1 चैंपियन माइंडसेट): हर दिन अपने अभ्यास का वीडियो रिकॉर्ड करें, अपनी गलतियाँ सुधारें और निरंतर अभ्यास जारी रखें—यही एक साधारण छात्र को वर्ल्ड नंबर-1 बनाता है।",
+    ans_pa: "ਚੈਪਟਰ 10 (World #1 ਮਾਈਂਡਸੈੱਟ): ਹਰ ਰੋਜ਼ ਆਪਣੇ ਅਭਿਆਸ ਦਾ ਵੀਡੀਓ ਰਿਕਾਰਡ ਕਰੋ, ਗਲਤੀਆਂ ਸੁਧਾਰੋ—ਇਹੀ ਅਨੁਸ਼ਾਸਨ ਵਰਲਡ ਨੰਬਰ-1 ਬਣਾਉਂਦਾ ਹੈ।",
+    ans_en: "Chapter 10 (World #1 Mindset): Record every practice session, analyze your angles, and stay consistent—discipline turns beginners into world champions.",
+    q: "world dance championship training routine"
   }
 ];
 
-const jobsData = [
+const jobGuides = [
   {
-    hi: ["1. आर्मी व एयरफोर्स स्कूल (APS/AFS)", "डिफेंस स्कूलों में डांस टीचर भर्ती"],
-    pa: ["1. ਆਰਮੀ ਤੇ ਏਅਰਫੋਰਸ ਸਕੂਲ (APS/AFS)", "ਡਿਫੈਂਸ ਸਕੂਲਾਂ ਵਿੱਚ ਡਾਂਸ ਟੀਚਰ ਭਰਤੀ"],
-    en: ["1. Army & Air Force Schools", "Dance Teacher jobs in APS & AFS"],
-    ans: {
-      hi: "आर्मी पब्लिक स्कूल (APS) और एयरफोर्स स्कूल (AFS) में डांस टीचर बनने के लिए किसी मान्यता प्राप्त संस्थान से डांस में डिप्लोमा या डिग्री (BPA/MPA) और इंग्लिश बोलने की बुनियादी समझ ज़रूरी है। चयन में डेमो क्लास और इंटरव्यू सबसे अहम होते हैं।",
-      pa: "ਆਰਮੀ ਪਬਲਿਕ ਸਕੂਲ (APS) ਅਤੇ ਏਅਰਫੋਰਸ ਸਕੂਲ (AFS) ਵਿੱਚ ਡਾਂਸ ਟੀਚਰ ਬਣਨ ਲਈ ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਸੰਸਥਾ ਤੋਂ ਡਾਂਸ ਵਿੱਚ ਡਿਪਲੋਮਾ ਜਾਂ ਡਿਗਰੀ (BPA/MPA) ਅਤੇ ਡੈਮੋ ਕਲਾਸ ਦਾ ਹੁਨਰ ਜ਼ਰੂਰੀ ਹੈ।",
-      en: "For Army Public Schools (APS) and Air Force Schools (AFS), you need a recognized Diploma or Degree (BPA/MPA) in Dance plus strong demo-class and stage choreography skills."
-    },
-    yt: "Army public school dance teacher recruitment interview"
+    hi: ["1. आर्मी व एयरफोर्स स्कूल (APS/AFS)", "स्कूल डांस टीचर भर्ती योग्यता और चयन"],
+    pa: ["1. ਆਰਮੀ ਤੇ ਏਅਰਫੋਰਸ ਸਕੂਲ (APS/AFS)", "ਸਕੂਲ ਡਾਂਸ ਟੀਚਰ ਭਰਤੀ ਯੋਗਤਾ ਅਤੇ ਚੋਣ"],
+    en: ["1. Army & Air Force School (APS/AFS)", "School Dance Teacher eligibility & selection"],
+    ans_hi: "आर्मी पब्लिक स्कूल (APS) और एयरफोर्स स्कूल (AFS) में डांस टीचर बनने के लिए मान्यता प्राप्त संस्थान से डांस में डिप्लोमा (प्रयाग संगीत समिति/भातखंडे) या BPA/BA (Dance) डिग्री और स्कूल स्तर पर बच्चों को कोरियोग्राफी सिखाने का अनुभव होना चाहिए।",
+    ans_pa: "ਆਰਮੀ ਪਬਲਿਕ ਸਕੂਲ (APS) ਤੇ ਏਅਰਫੋਰਸ ਸਕੂਲ (AFS) ਵਿੱਚ ਡਾਂਸ ਟੀਚਰ ਬਣਨ ਲਈ ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਸੰਸਥਾ ਤੋਂ ਡਾਂਸ ਡਿਪਲੋਮਾ ਜਾਂ BPA/BA ਡਿਗਰੀ ਅਤੇ ਬੱਚਿਆਂ ਨੂੰ ਸਿਖਾਉਣ ਦਾ ਤਜਰਬਾ ਜ਼ਰੂਰੀ ਹੈ।",
+    ans_en: "For Army (APS) & Air Force (AFS) schools, you need a recognized Dance Diploma (Prayag Sangit Samiti/Bhatkhande) or BPA/BA in Dance plus school event choreography experience.",
+    q: "Army Public School Dance Teacher vacancy eligibility"
   },
   {
-    hi: ["2. नवोदय (JNV) व केंद्रीय विद्यालय", "सरकारी आवासीय स्कूलों में अवसर"],
-    pa: ["2. ਨਵੋਦਿਆ (JNV) ਤੇ ਕੇਂਦਰੀ ਵਿਦਿਆਲਿਆ", "ਸਰਕਾਰੀ ਸਕੂਲਾਂ ਵਿੱਚ ਡਾਂਸ ਟੀਚਰ ਮੌਕੇ"],
-    en: ["2. Navodaya (JNV) & KVS", "Central Govt school dance teacher opportunities"],
-    ans: {
-      hi: "जवाहर नवोदय विद्यालय (JNV) और केंद्रीय विद्यालय (KVS) में आर्ट/डांस इंस्ट्रक्टर के पदों पर नियमित व संविदा भर्ती निकलती है। इसके लिए प्रयाग संगीत समिति, भातखंडे या किसी विश्वविद्यालय से स्नातक/डिप्लोमा और लोक नृत्य व राष्ट्रीय कार्यक्रमों की तैयारी का अनुभव काम आता है।",
-      pa: "ਜਵਾਹਰ ਨਵੋਦਿਆ ਵਿਦਿਆਲਿਆ (JNV) ਅਤੇ ਕੇਂਦਰੀ ਵਿਦਿਆਲਿਆ (KVS) ਵਿੱਚ ਡਾਂਸ ਇੰਸਟ੍ਰਕਟਰ ਦੀਆਂ ਪੋਸਟਾਂ ਨਿਕਲਦੀਆਂ ਹਨ। ਇਸ ਲਈ ਯੂਨੀਵਰਸਿਟੀ ਡਿਗਰੀ/ਡਿਪਲੋਮਾ ਅਤੇ ਲੋਕ ਨਾਚ ਤਿਆਰ ਕਰਵਾਉਣ ਦਾ ਤਜਰਬਾ ਬਹੁਤ ਕੰਮ ਆਉਂਦਾ ਹੈ।",
-      en: "JNV and KVS hire Dance Instructors on regular and contractual basis. A university degree/diploma in dance and experience preparing students for national cultural events are key."
-    },
-    yt: "Navodaya Vidyalaya JNV dance music teacher vacancy"
+    hi: ["2. नवोदय व केंद्रीय विद्यालय (JNV/KVS)", "सरकारी आवासीय विद्यालयों में भर्ती प्रक्रिया"],
+    pa: ["2. ਨਵੋਦਿਆ ਤੇ ਕੇਂਦਰੀ ਵਿਦਿਆਲਿਆ (JNV/KVS)", "ਸਰਕਾਰੀ ਸਕੂਲਾਂ ਵਿੱਚ ਭਰਤੀ ਪ੍ਰਕਿਰਿਆ"],
+    en: ["2. Navodaya & Kendriya Vidyalaya (JNV/KVS)", "Govt residential school recruitment process"],
+    ans_hi: "जवाहर नवोदय विद्यालय (JNV) और केंद्रीय विद्यालय (KVS) में म्यूज़िक/डांस टीचर के लिए मान्यता प्राप्त विश्वविद्यालय से डिग्री/डिप्लोमा, लोक व शास्त्रीय नृत्य का ज्ञान, और प्रैक्टिकल डेमो टेस्ट पास करना ज़रूरी होता है।",
+    ans_pa: "ਜਵਾਹਰ ਨਵੋਦਿਆ ਵਿਦਿਆਲਿਆ (JNV) ਤੇ ਕੇਂਦਰੀ ਵਿਦਿਆਲਿਆ (KVS) ਵਿੱਚ ਭਰਤੀ ਲਈ ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਡਿਗਰੀ/ਡਿਪਲੋਮਾ, ਲੋਕ ਤੇ ਸ਼ਾਸਤਰੀ ਨਾਚ ਦਾ ਗਿਆਨ ਅਤੇ ਪ੍ਰੈਕਟੀਕਲ ਡੈਮੋ ਟੈਸਟ ਪਾਸ ਕਰਨਾ ਜ਼ਰੂਰੀ ਹੈ।",
+    ans_en: "For JNV and KVS recruitment, candidates need a recognized Dance/Performing Arts degree or diploma, knowledge of Indian folk & classical styles, and strong practical demo skills.",
+    q: "JNV Navodaya Vidyalaya Dance Music teacher recruitment"
   },
   {
-    hi: ["3. ज़रूरी डिप्लोमा व डिग्री कोर्स", "सरकारी नौकरी के लिए मान्यता प्राप्त कोर्स"],
-    pa: ["3. ਜ਼ਰੂਰੀ ਡਿਪਲੋਮਾ ਤੇ ਡਿਗਰੀ ਕੋਰਸ", "ਸਰਕਾਰੀ ਨੌਕਰੀ ਲਈ ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਕੋਰਸ"],
-    en: ["3. Recognized Diplomas & Degrees", "Qualifications required for govt school jobs"],
-    ans: {
-      hi: "सरकारी और बड़े प्राइवेट स्कूलों में नौकरी के लिए प्रयाग संगीत समिति (प्रयागराज) से 'प्रभाकर', प्राचीन कला केंद्र (चंडीगढ़) से 'विशारद', या UGC मान्यता प्राप्त विश्वविद्यालय से BPA (Bachelor of Performing Arts) करना सबसे सुरक्षित रास्ता है।",
-      pa: "ਸਰਕਾਰੀ ਅਤੇ ਵੱਡੇ ਸਕੂਲਾਂ ਵਿੱਚ ਨੌਕਰੀ ਲਈ ਪ੍ਰਾਚੀਨ ਕਲਾ ਕੇਂਦਰ (ਚੰਡੀਗੜ੍ਹ) ਤੋਂ 'ਵਿਸ਼ਾਰਦ', ਪ੍ਰਯਾਗ ਸੰਗੀਤ ਸੰਮਤੀ ਤੋਂ 'ਪ੍ਰਭਾਕਰ' ਜਾਂ UGC ਯੂਨੀਵਰਸਿਟੀ ਤੋਂ BPA ਡਿਗਰੀ ਕਰਨਾ ਸਭ ਤੋਂ ਵਧੀਆ ਹੈ।",
-      en: "Earn 'Visharad' from Pracheen Kala Kendra (Chandigarh), 'Prabhakar' from Prayag Sangeet Samiti, or a UGC-recognized BPA degree to qualify for top school jobs."
-    },
-    yt: "Pracheen Kala Kendra Visharad Prayag Sangeet Samiti dance"
+    hi: ["3. मान्यता प्राप्त डिप्लोमा व डिग्री", "12वीं के बाद कौन-सा डांस कोर्स करें"],
+    pa: ["3. ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਡਿਪਲੋਮਾ ਤੇ ਡਿਗਰੀ", "12ਵੀਂ ਤੋਂ ਬਾਅਦ ਕਿਹੜਾ ਡਾਂਸ ਕੋਰਸ ਕਰੀਏ"],
+    en: ["3. Recognized Diploma & Degree", "Best certified dance courses after 12th"],
+    ans_hi: "सरकारी व प्राइवेट स्कूल जॉब के लिए प्रयाग संगीत समिति (प्रयागराज), भातखंडे संगीत संस्थान (लखनऊ), या UGC मान्यता प्राप्त विश्वविद्यालय से BPA (Bachelor of Performing Arts) / MPA करें।",
+    ans_pa: "ਸਰਕਾਰੀ ਤੇ ਪ੍ਰਾਈਵੇਟ ਸਕੂਲ ਜੌਬ ਲਈ ਪ੍ਰਯਾਗ ਸੰਗੀਤ ਸਮਿਤੀ, ਭਾਤਖੰਡੇ ਸੰਗੀਤ ਸੰਸਥਾਨ, ਜਾਂ UGC ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਯੂਨੀਵਰਸਿਟੀ ਤੋਂ BPA / MPA ਕੋਰਸ ਕਰੋ।",
+    ans_en: "Earn a recognized Prabhakar/Diploma from Prayag Sangit Samiti or Bhatkhande, or pursue a UGC-approved BPA / MPA degree in Dance.",
+    q: "UGC recognized dance diploma BPA degree colleges India"
   },
   {
-    hi: ["4. इंटरव्यू व डेमो क्लास टिप्स", "स्कूल प्रिंसिपल को पहली बार में कैसे जीतें"],
-    pa: ["4. ਇੰਟਰਵਿਊ ਤੇ ਡੈਮੋ ਕਲਾਸ ਟਿਪਸ", "ਸਕੂਲ ਪ੍ਰਿੰਸੀਪਲ ਨੂੰ ਪਹਿਲੀ ਵਾਰ ਵਿੱਚ ਕਿਵੇਂ ਜਿੱਤੀਏ"],
-    en: ["4. Interview & Demo Class Tips", "How to ace school selection panels"],
-    ans: {
-      hi: "डेमो क्लास में बच्चों को 10 मिनट के अंदर अनुशासन के साथ देशभक्ति या लोक नृत्य का एक छोटा हिस्सा सिखाकर दिखाएं। प्रिंसिपल को बताएं कि आप वार्षिक उत्सव (Annual Day), 15 अगस्त और 26 जनवरी के कार्यक्रम बिना बाहरी खर्च के तैयार करवा सकते हैं।",
-      pa: "ਡੈਮੋ ਕਲਾਸ ਵਿੱਚ ਬੱਚਿਆਂ ਨੂੰ 10 ਮਿੰਟ ਦੇ ਅੰਦਰ ਅਨੁਸ਼ਾਸਨ ਨਾਲ ਦੇਸ਼ ਭਗਤੀ ਜਾਂ ਲੋਕ ਨਾਚ ਦਾ ਇੱਕ ਛੋਟਾ ਹਿੱਸਾ ਸਿਖਾ ਕੇ ਦਿਖਾਓ। ਸਾਲਾਨਾ ਸਮਾਗਮ ਅਤੇ 15 ਅਗਸਤ ਦੇ ਪ੍ਰੋਗਰਾਮ ਤਿਆਰ ਕਰਵਾਉਣ ਦੀ ਯੋਜਨਾ ਦੱਸੋ।",
-      en: "In your demo class, teach a disciplined 10-minute patriotic or folk routine. Highlight your ability to direct Annual Day, Independence Day, and Republic Day shows independently."
-    },
-    yt: "dance teacher demo class interview tips in school"
+    hi: ["4. स्कूल इंटरव्यू व डेमो क्लास टिप्स", "चयन समिति को 5 मिनट में कैसे प्रभावित करें"],
+    pa: ["4. ਸਕੂਲ ਇੰਟਰਵਿਊ ਤੇ ਡੈਮੋ ਕਲਾਸ ਟਿਪਸ", "ਚੋਣ ਕਮੇਟੀ ਨੂੰ 5 ਮਿੰਟਾਂ ਵਿੱਚ ਕਿਵੇਂ ਪ੍ਰਭਾਵਿਤ ਕਰੀਏ"],
+    en: ["4. School Interview & Demo Tips", "How to impress selection panel in 5 minutes"],
+    ans_hi: "इंटरव्यू में बच्चों के स्तर के अनुसार देशभक्ति, लोक नृत्य और वार्षिक उत्सव (Annual Day) थीम की कोरियोग्राफी तैयार रखें। साफ़ आवाज़ में 8-काउंट गिनकर बच्चों को सिखाने का डेमो दें।",
+    ans_pa: "ਇੰਟਰਵਿਊ ਵਿੱਚ ਦੇਸ਼ਭਗਤੀ, ਲੋਕ ਨਾਚ ਅਤੇ ਐਨੂਅਲ ਡੇਅ ਥੀਮ ਦੀ ਕੋਰੀਓਗ੍ਰਾਫੀ ਤਿਆਰ ਰੱਖੋ। ਸਾਫ਼ ਆਵਾਜ਼ ਵਿੱਚ 8-ਕਾਊਂਟ ਗਿਣ ਕੇ ਬੱਚਿਆਂ ਨੂੰ ਸਿਖਾਉਣ ਦਾ ਡੈਮੋ ਦਿਓ।",
+    ans_en: "Prepare a patriotic and folk choreography demo, show how you teach kids using clear 8-counts, and bring photos/videos of past annual day events.",
+    q: "dance teacher interview demo class tips school"
   },
   {
-    hi: ["5. अपनी डांस एकेडमी खोलें", "कम खर्च में खुद की एकेडमी से कमाई"],
-    pa: ["5. ਆਪਣੀ ਡਾਂਸ ਅਕੈਡਮੀ ਖੋਲ੍ਹੋ", "ਘੱਟ ਖਰਚੇ ਵਿੱਚ ਖੁਦ ਦੀ ਅਕੈਡਮੀ ਤੋਂ ਕਮਾਈ"],
-    en: ["5. Start Your Own Academy", "Build a profitable local dance studio"],
-    ans: {
-      hi: "शाम को 2 घंटे एक साफ़ हॉल, बड़ा आईना और ब्लूटूथ स्पीकर लेकर बच्चों और महिलाओं के लिए फिटनेस व डांस बैच शुरू करें। 25 छात्र × ₹600 फीस = ₹15,000 प्रति माह अतिरिक्त कमाई आसानी से शुरू हो सकती है।",
-      pa: "ਸ਼ਾਮ ਨੂੰ 2 ਘੰਟੇ ਇੱਕ ਸਾਫ਼ ਹਾਲ, ਵੱਡਾ ਸ਼ੀਸ਼ਾ ਅਤੇ ਬਲੂਟੁੱਥ ਸਪੀਕਰ ਲੈ ਕੇ ਬੱਚਿਆਂ ਲਈ ਡਾਂਸ ਬੈਚ ਸ਼ੁਰੂ ਕਰੋ। 25 ਵਿਦਿਆਰਥੀ × ₹600 ਫੀਸ = ₹15,000 ਮਹੀਨਾ ਆਸਾਨੀ ਨਾਲ ਕਮਾਏ ਜਾ ਸਕਦੇ ਹਨ।",
-      en: "Start evening batches with a mirror and speaker. Even 25 students at ₹600/month generates ₹15,000/month in steady part-time income."
-    },
-    yt: "how to start a dance academy in India"
+    hi: ["5. अपनी डांस एकेडमी खोलने का प्लान", "कम खर्च में अपना डांस स्टूडियो कैसे शुरू करें"],
+    pa: ["5. ਆਪਣੀ ਡਾਂਸ ਅਕੈਡਮੀ ਖੋਲ੍ਹਣ ਦਾ ਪਲਾਨ", "ਘੱਟ ਖਰਚ ਵਿੱਚ ਆਪਣਾ ਡਾਂਸ ਸਟੂਡੀਓ ਕਿਵੇਂ ਸ਼ੁਰੂ ਕਰੀਏ"],
+    en: ["5. Start Your Own Dance Academy", "Low-cost blueprint to launch a dance studio"],
+    ans_hi: "शुरुआत में शाम के समय स्कूल या कम्युनिटी हॉल किराए पर लेकर वीकेंड बैच शुरू करें। एक अच्छा ब्लूटूथ स्पीकर, बड़ा शीशा और बच्चों के सर्टिफिकेट प्रोग्राम से आप महीने के ₹25,000 से ₹80,000 कमा सकते हैं।",
+    ans_pa: "ਸ਼ੁਰੂਆਤ ਵਿੱਚ ਸ਼ਾਮ ਸਮੇਂ ਹਾਲ ਕਿਰਾਏ 'ਤੇ ਲੈ ਕੇ ਵੀਕਐਂਡ ਬੈਚ ਸ਼ੁਰੂ ਕਰੋ। ਇੱਕ ਵਧੀਆ ਸਪੀਕਰ ਤੇ ਸ਼ੀਸ਼ੇ ਨਾਲ ਤੁਸੀਂ ਮਹੀਨੇ ਦੇ ₹25,000 ਤੋਂ ₹80,000 ਕਮਾ ਸਕਦੇ ਹੋ।",
+    ans_en: "Start with evening/weekend batches in a rented hall with a mirror and sound system, offering monthly kids classes and annual showcase certificates.",
+    q: "how to start a dance academy business in India"
   },
   {
-    hi: ["6. वेडिंग कोरियोग्राफी व YouTube", "शादी इवेंट और सोशल मीडिया से कमाई"],
-    pa: ["6. ਵੈਡਿੰਗ ਕੋਰੀਓਗ੍ਰਾਫੀ ਤੇ YouTube", "ਵਿਆਹ ਸਮਾਗਮ ਅਤੇ ਸੋਸ਼ਲ ਮੀਡੀਆ ਤੋਂ ਕਮਾਈ"],
-    en: ["6. Wedding Choreography & YouTube", "Earn from events and online dance videos"],
-    ans: {
-      hi: "शादी के संगीत फंक्शन के लिए परिवार को 4-5 गानों पर डांस सिखाने के ₹10,000 से ₹35,000 तक मिलते हैं। साथ ही अपने शॉर्ट डांस ट्यूटोरियल YouTube और Instagram पर डालकर स्पॉन्सरशिप व ऑनलाइन क्लास से कमाएं।",
-      pa: "ਵਿਆਹ ਦੇ ਸੰਗੀਤ ਫੰਕਸ਼ਨ ਲਈ ਪਰਿਵਾਰ ਨੂੰ 4-5 ਗਾਣਿਆਂ 'ਤੇ ਡਾਂਸ ਸਿਖਾਉਣ ਦੇ ₹10,000 ਤੋਂ ₹35,000 ਤੱਕ ਮਿਲਦੇ ਹਨ। ਨਾਲ ਹੀ YouTube ਤੇ Instagram 'ਤੇ ਟਿਊਟੋਰਿਅਲ ਪਾ ਕੇ ਕਮਾਓ।",
-      en: "Wedding sangeet choreography pays ₹10,000–₹35,000 per family event, while short tutorial reels attract global students and brand deals."
-    },
-    yt: "wedding sangeet choreography business tips"
+    hi: ["6. वेडिंग कोरियोग्राफी व YouTube कमाई", "स्टेज शो, संगीत और ऑनलाइन क्लास से आय"],
+    pa: ["6. ਵੈਡਿੰਗ ਕੋਰੀਓਗ੍ਰਾਫੀ ਤੇ YouTube ਕਮਾਈ", "ਸਟੇਜ ਸ਼ੋਅ, ਸੰਗੀਤ ਅਤੇ ਆਨਲਾਈਨ ਕਲਾਸ ਤੋਂ ਆਮਦਨ"],
+    en: ["6. Wedding Choreography & YouTube", "Earn from sangeet events & online classes"],
+    ans_hi: "शादी के संगीत फंक्शन की कोरियोग्राफी से प्रति इवेंट ₹10,000 से ₹50,000 तक कमाई होती है। साथ ही अपने स्टेप ट्यूटोरियल YouTube Shorts और Instagram पर डालकर ग्लोबल छात्र जोड़ें।",
+    ans_pa: "ਵਿਆਹ ਦੇ ਸੰਗੀਤ ਫੰਕਸ਼ਨ ਦੀ ਕੋਰੀਓਗ੍ਰਾਫੀ ਤੋਂ ਪ੍ਰਤੀ ਈਵੈਂਟ ₹10,000 ਤੋਂ ₹50,000 ਤੱਕ ਕਮਾਈ ਹੁੰਦੀ ਹੈ। ਨਾਲ ਹੀ YouTube Shorts 'ਤੇ ਟਿਊਟੋਰੀਅਲ ਪਾਓ।",
+    ans_en: "Earn ₹10,000–₹50,000 per wedding sangeet project and build global students by posting 30-second step breakdowns on YouTube Shorts and Reels.",
+    q: "wedding choreography business and online dance teaching"
   }
-];
-
-const gearData = [
-  { hi: ["👟 डांस व स्पोर्ट्स शूज़", "हल्के व फ्लेक्सिबल प्रैक्टिस जूते"], pa: ["👟 ਡਾਂਸ ਤੇ ਸਪੋਰਟਸ ਸ਼ੂਜ਼", "ਹਲਕੇ ਤੇ ਫਲੈਕਸੀਬਲ ਪ੍ਰੈਕਟਿਸ ਜੁੱਤੇ"], en: ["👟 Dance & Training Shoes", "Lightweight flexible practice sneakers"], q: "lightweight flexible dance sneakers shoes" },
-  { hi: ["🔊 पोर्टेबल पार्टी स्पीकर", "तेज़ बेस वाला प्रैक्टिस स्पीकर"], pa: ["🔊 ਪੋਰਟੇਬਲ ਪਾਰਟੀ ਸਪੀਕਰ", "ਤੇਜ਼ ਬੇਸ ਵਾਲਾ ਪ੍ਰੈਕਟਿਸ ਸਪੀਕਰ"], en: ["🔊 Portable Practice Speaker", "High-bass Bluetooth studio speaker"], q: "portable loud bluetooth party speaker for dance" },
-  { hi: ["🧘 स्ट्रेचिंग व योगा मैट", "फ्लोर-वर्क और फ्लेक्सिबिलिटी मैट"], pa: ["🧘 ਸਟ੍ਰੈਚਿੰਗ ਤੇ ਯੋਗਾ ਮੈਟ", "ਫਲੋਰ-ਵਰਕ ਅਤੇ ਫਲੈਕਸੀਬਿਲਿਟੀ ਮੈਟ"], en: ["🧘 Stretching & Floor Mat", "Non-slip mat for floor-work & splits"], q: "thick non slip exercise yoga mat" },
-  { hi: ["📱 रिंग लाइट व ट्राइपॉड", "डांस वीडियो रिकॉर्डिंग सेटअप"], pa: ["📱 ਰਿੰਗ ਲਾਈਟ ਤੇ ਟ੍ਰਾਈਪੌਡ", "ਡਾਂਸ ਵੀਡੀਓ ਰਿਕਾਰਡਿੰਗ ਸੈੱਟਅੱਪ"], en: ["📱 Ring Light & Tripod", "Record crisp dance reels & auditions"], q: "ring light with tripod stand for mobile video" }
 ];
 
 function renderAll() {
-  const cGrid = document.getElementById('danceChaptersGrid');
-  cGrid.innerHTML = '';
-  chaptersData.forEach((item, idx) => {
-    const btn = document.createElement('button');
-    btn.className = 'tool-btn';
-    btn.innerHTML = `<div class="tool-head">${item[currentLang][0]}</div><div class="tool-sub">${item[currentLang][1]}</div>`;
-    btn.onclick = () => selectTopic(item.ans[currentLang], item.yt);
-    cGrid.appendChild(btn);
-  });
+  const tag = localStorage.getItem('dv_aff') || 'priceguard-21';
+  const bGrid = document.getElementById('bookGrid');
+  bGrid.innerHTML = bookChapters.map((c, i) => `
+    <button class="tool-btn" onclick="selectItem('book', ${i})">
+      <b>${c[curLang][0]}</b>
+      <span>${c[curLang][1]}</span>
+    </button>
+  `).join('');
 
   const jGrid = document.getElementById('jobsGrid');
-  jGrid.innerHTML = '';
-  jobsData.forEach((item) => {
-    const btn = document.createElement('button');
-    btn.className = 'tool-btn';
-    btn.innerHTML = `<div class="tool-head">${item[currentLang][0]}</div><div class="tool-sub">${item[currentLang][1]}</div>`;
-    btn.onclick = () => selectTopic(item.ans[currentLang], item.yt);
-    jGrid.appendChild(btn);
-  });
+  jGrid.innerHTML = jobGuides.map((j, i) => `
+    <button class="tool-btn" onclick="selectItem('job', ${i})">
+      <b>${j[curLang][0]}</b>
+      <span>${j[curLang][1]}</span>
+    </button>
+  `).join('');
 
-  const gGrid = document.getElementById('gearGrid');
-  gGrid.innerHTML = '';
-  gearData.forEach((item) => {
-    const btn = document.createElement('button');
-    btn.className = 'tool-btn';
-    btn.innerHTML = `<div class="tool-head">${item[currentLang][0]}</div><div class="tool-sub">${item[currentLang][1]}</div>`;
-    btn.onclick = () => {
-      const url = 'https://www.amazon.in/s?k=' + encodeURIComponent(item.q) + '&tag=' + encodeURIComponent(savedTag);
-      window.open(url, '_blank', 'noopener');
-    };
-    gGrid.appendChild(btn);
-  });
+  const mGrid = document.getElementById('mallGrid');
+  mGrid.innerHTML = `
+    <a class="mall-link" href="https://www.amazon.in/s?k=dance+shoes+sneakers&tag=${tag}" target="_blank">👟 Amazon Dance Shoes</a>
+    <a class="mall-link" href="https://www.amazon.in/s?k=portable+bluetooth+party+speaker&tag=${tag}" target="_blank">🔊 Studio Bluetooth Speaker</a>
+    <a class="mall-link" href="https://www.amazon.in/s?k=yoga+stretching+mat+6mm&tag=${tag}" target="_blank">🧘 Stretching & Yoga Mat</a>
+    <a class="mall-link" href="https://www.amazon.com/s?k=professional+dance+shoes&tag=${tag}" target="_blank">🌍 Amazon Global ($) Store</a>
+  `;
+}
 
-  if (currentLang === 'hi') {
-    document.getElementById('langBtn').textContent = '🌐 भाषा: हिंदी';
-    document.getElementById('subTitle').textContent = 'Zero से World #1 डांसर और सरकारी स्कूल (APS • AFS • JNV • KVS) टीचर करियर गाइड';
-    document.getElementById('queryInput').placeholder = 'पूछें: Zero से डांस कैसे सीखें या JNV/APS टीचर कैसे बनें...';
-    document.getElementById('searchBtn').textContent = 'खोजें';
-    document.getElementById('partnerHead').textContent = '🎓 ऑनलाइन डांस क्लास व स्कूल वर्कशॉप बुकिंग';
-    document.getElementById('partnerSub').textContent = 'सीधे मास्टर कोच से बेसिक से प्रो ट्रेनिंग व इंटरव्यू तैयारी';
-    document.getElementById('partnerBtn').textContent = 'बुक करें ₹199';
-    document.getElementById('speakBtn').textContent = '🔊 ऊँची आवाज़ में सुनें';
-    document.getElementById('stopBtn').textContent = '⏹️ आवाज़ रोकें';
-    document.getElementById('googleProofBtn').textContent = '🔍 Google प्रूफ़';
-    document.getElementById('ytVideoBtn').textContent = '▶️ डांस वीडियो देखें';
-    document.getElementById('studioTitle').textContent = '🎵 लाइव 8-Count Beat Studio (प्रैक्टिस काउंटर)';
-    document.getElementById('beatSlowBtn').textContent = '▶️ स्लो प्रैक्टिस (95 BPM)';
-    document.getElementById('beatFastBtn').textContent = '⚡ फ़ास्ट बीट (122 BPM)';
-    document.getElementById('beatStopBtn').textContent = '⏹️ बीट रोकें';
-    document.getElementById('bookTitle').textContent = '📖 Zero से World #1 डांसर पूरी किताब (10 चैप्टर)';
-    document.getElementById('jobsTitle').textContent = '🏫 सरकारी स्कूल टीचर जॉब व डांस कमाई गाइड (6 रास्ते)';
-    document.getElementById('gearTitle').textContent = '👟 डांस शूज़, स्पीकर व स्टूडियो सामान (असली स्टोर)';
-    document.getElementById('nav1').textContent = 'होम कोच';
-    document.getElementById('nav2').textContent = 'बीट स्टूडियो';
-    document.getElementById('nav3').textContent = 'डांस बुक';
-    document.getElementById('nav4').textContent = 'स्कूल जॉब';
-    document.getElementById('nav5').textContent = 'कमाई/फीस';
-  } else if (currentLang === 'pa') {
-    document.getElementById('langBtn').textContent = '🌐 ਭਾਸ਼ਾ: ਪੰਜਾਬੀ';
-    document.getElementById('subTitle').textContent = 'Zero ਤੋਂ World #1 ਡਾਂਸਰ ਅਤੇ ਸਰਕਾਰੀ ਸਕੂਲ (APS • AFS • JNV • KVS) ਟੀਚਰ ਕਰੀਅਰ ਗਾਈਡ';
-    document.getElementById('queryInput').placeholder = 'ਪੁੱਛੋ: Zero ਤੋਂ ਡਾਂਸ ਕਿਵੇਂ ਸਿੱਖੀਏ ਜਾਂ JNV/APS ਟੀਚਰ ਕਿਵੇਂ ਬਣੀਏ...';
-    document.getElementById('searchBtn').textContent = 'ਖੋਜੋ';
-    document.getElementById('partnerHead').textContent = '🎓 ਆਨਲਾਈਨ ਡਾਂਸ ਕਲਾਸ ਤੇ ਸਕੂਲ ਵਰਕਸ਼ਾਪ ਬੁਕਿੰਗ';
-    document.getElementById('partnerSub').textContent = 'ਸਿੱਧਾ ਮਾਸਟਰ ਕੋਚ ਤੋਂ ਬੇਸਿਕ ਤੋਂ ਪ੍ਰੋ ਟ੍ਰੇਨਿੰਗ ਤੇ ਇੰਟਰਵਿਊ ਤਿਆਰੀ';
-    document.getElementById('partnerBtn').textContent = 'ਬੁੱਕ ਕਰੋ ₹199';
-    document.getElementById('speakBtn').textContent = '🔊 ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਸੁਣੋ';
-    document.getElementById('stopBtn').textContent = '⏹️ ਆਵਾਜ਼ ਰੋਕੋ';
-    document.getElementById('googleProofBtn').textContent = '🔍 Google ਪਰੂਫ਼';
-    document.getElementById('ytVideoBtn').textContent = '▶️ ਡਾਂਸ ਵੀਡੀਓ ਦੇਖੋ';
-    document.getElementById('studioTitle').textContent = '🎵 ਲਾਈਵ 8-Count Beat Studio (ਪ੍ਰੈਕਟਿਸ ਕਾਊਂਟਰ)';
-    document.getElementById('beatSlowBtn').textContent = '▶️ ਸਲੋ ਪ੍ਰੈਕਟਿਸ (95 BPM)';
-    document.getElementById('beatFastBtn').textContent = '⚡ ਫਾਸਟ ਬੀਟ (122 BPM)';
-    document.getElementById('beatStopBtn').textContent = '⏹️ ਬੀਟ ਰੋਕੋ';
-    document.getElementById('bookTitle').textContent = '📖 Zero ਤੋਂ World #1 ਡਾਂਸਰ ਪੂਰੀ ਕਿਤਾਬ (10 ਚੈਪਟਰ)';
-    document.getElementById('jobsTitle').textContent = '🏫 ਸਰਕਾਰੀ ਸਕੂਲ ਟੀਚਰ ਜੌਬ ਤੇ ਡਾਂਸ ਕਮਾਈ ਗਾਈਡ (6 ਰਸਤੇ)';
-    document.getElementById('gearTitle').textContent = '👟 ਡਾਂਸ ਸ਼ੂਜ਼, ਸਪੀਕਰ ਤੇ ਸਟੂਡੀਓ ਸਾਮਾਨ (ਅਸਲੀ ਸਟੋਰ)';
-    document.getElementById('nav1').textContent = 'ਹੋਮ ਕੋਚ';
-    document.getElementById('nav2').textContent = 'ਬੀਟ ਸਟੂਡੀਓ';
-    document.getElementById('nav3').textContent = 'ਡਾਂਸ ਬੁੱਕ';
-    document.getElementById('nav4').textContent = 'ਸਕੂਲ ਜੌਬ';
-    document.getElementById('nav5').textContent = 'ਕਮਾਈ/ਫੀਸ';
+function selectItem(type, idx) {
+  const item = type === 'book' ? bookChapters[idx] : jobGuides[idx];
+  const ans = item['ans_' + curLang];
+  document.getElementById('ansBox').innerText = ans;
+  document.getElementById('googleProofLink').href = 'https://www.google.com/search?q=' + encodeURIComponent(item.q);
+  const customYt = localStorage.getItem('dv_yt');
+  document.getElementById('ytProofLink').href = customYt ? customYt : ('https://www.youtube.com/results?search_query=' + encodeURIComponent(item.q));
+  speakText(ans);
+}
+
+function askCoach() {
+  const q = document.getElementById('qInput').value.trim();
+  if (!q) return;
+  let reply = '';
+  if (curLang === 'pa') {
+    reply = `ਤੁਹਾਡੇ ਸਵਾਲ '${q}' ਲਈ ਸਲਾਹ: ਰੋਜ਼ 15 ਮਿੰਟ ਵਾਰਮ-ਅੱਪ ਤੇ 8-ਕਾਊਂਟ ਬੀਟ 'ਤੇ ਅਭਿਆਸ ਕਰੋ ਅਤੇ ਹੇਠਾਂ ਦਿੱਤੇ 'Google ਪਰੂਫ਼' ਜਾਂ 'ਡਾਂਸ ਵੀਡੀਓ ਦੇਖੋ' ਬਟਨ 'ਤੇ ਟੈਪ ਕਰਕੇ ਲਾਈਵ ਟਿਊਟੋਰੀਅਲ ਦੇਖੋ।`;
+  } else if (curLang === 'en') {
+    reply = `Coach Advice for '${q}': Warm up for 15 minutes, practice with the 8-Count Beat Studio below, and tap 'Google Proof' or 'Watch Dance Videos' for live tutorials.`;
   } else {
-    document.getElementById('langBtn').textContent = '🌐 Language: English';
-    document.getElementById('subTitle').textContent = 'Zero to World #1 Dancer & Govt School (APS • AFS • JNV • KVS) Teacher Career Guide';
-    document.getElementById('queryInput').placeholder = 'Ask: How to start dancing from zero or become JNV/APS teacher...';
-    document.getElementById('searchBtn').textContent = 'Search';
-    document.getElementById('partnerHead').textContent = '🎓 Online Dance Class & School Workshop Booking';
-    document.getElementById('partnerSub').textContent = 'Direct Zero-to-Pro training & interview prep with Master Coach';
-    document.getElementById('partnerBtn').textContent = 'Book ₹199 / $5';
-    document.getElementById('speakBtn').textContent = '🔊 Listen Loudly';
-    document.getElementById('stopBtn').textContent = '⏹️ Stop Voice';
-    document.getElementById('googleProofBtn').textContent = '🔍 Google Proof';
-    document.getElementById('ytVideoBtn').textContent = '▶️ Watch Dance Videos';
-    document.getElementById('studioTitle').textContent = '🎵 Live 8-Count Beat Studio (Practice Counter)';
-    document.getElementById('beatSlowBtn').textContent = '▶️ Slow Practice (95 BPM)';
-    document.getElementById('beatFastBtn').textContent = '⚡ Fast Beat (122 BPM)';
-    document.getElementById('beatStopBtn').textContent = '⏹️ Stop Beat';
-    document.getElementById('bookTitle').textContent = '📖 Zero to World #1 Dancer Complete Book (10 Chapters)';
-    document.getElementById('jobsTitle').textContent = '🏫 Govt School Teacher Jobs & Dance Earning Guide (6 Paths)';
-    document.getElementById('gearTitle').textContent = '👟 Dance Shoes, Speakers & Studio Gear (Verified Store)';
-    document.getElementById('nav1').textContent = 'Home Coach';
-    document.getElementById('nav2').textContent = 'Beat Studio';
-    document.getElementById('nav3').textContent = 'Dance Book';
-    document.getElementById('nav4').textContent = 'School Jobs';
-    document.getElementById('nav5').textContent = 'Earn/Fees';
+    reply = `आपके सवाल '${q}' के लिए सलाह: रोज़ 15 मिनट वार्म-अप व 8-काउंट बीट पर अभ्यास करें और नीचे दिए गए 'Google प्रूफ़' या 'डांस वीडियो देखें' बटन पर टैप करके लाइव ट्यूटोरियल देखें।`;
   }
+  document.getElementById('ansBox').innerText = reply;
+  document.getElementById('googleProofLink').href = 'https://www.google.com/search?q=' + encodeURIComponent(q + ' dance tutorial');
+  document.getElementById('ytProofLink').href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q + ' dance tutorial');
+  speakText(reply);
 }
 
 function cycleLang() {
-  stopSpeech();
-  if (currentLang === 'hi') currentLang = 'pa';
-  else if (currentLang === 'pa') currentLang = 'en';
-  else currentLang = 'hi';
-  renderAll();
-  const intro = {
-    hi: "हिंदी भाषा चुन ली गई है। अब आप किसी भी डांस चैप्टर या सरकारी स्कूल जॉब बटन पर टैप करें।",
-    pa: "ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਚੁਣ ਲਈ ਗਈ ਹੈ। ਹੁਣ ਤੁਸੀਂ ਕਿਸੇ ਵੀ ਡਾਂਸ ਚੈਪਟਰ ਜਾਂ ਸਰਕਾਰੀ ਸਕੂਲ ਜੌਬ ਬਟਨ 'ਤੇ ਟੈਪ ਕਰੋ।",
-    en: "English language selected. Tap any dance chapter or school teacher career guide below."
-  };
-  document.getElementById('answerText').textContent = intro[currentLang];
-  speakText(intro[currentLang]);
-}
+  if (curLang === 'hi') curLang = 'pa';
+  else if (curLang === 'pa') curLang = 'en';
+  else curLang = 'hi';
 
-function toggleVoice() {
-  voiceEnabled = !voiceEnabled;
-  const btn = document.getElementById('voiceToggleBtn');
-  if (voiceEnabled) {
-    btn.textContent = currentLang === 'pa' ? '🔊 ਆਵਾਜ਼: ਚਾਲੂ' : (currentLang === 'en' ? '🔊 Voice: ON' : '🔊 आवाज़: चालू');
-    speakCurrent();
-  } else {
-    stopSpeech();
-    btn.textContent = currentLang === 'pa' ? '🔇 ਆਵਾਜ਼: ਬੰਦ' : (currentLang === 'en' ? '🔇 Voice: OFF' : '🔇 आवाज़: बंद');
-  }
-}
-
-function selectTopic(text, ytQuery) {
-  document.getElementById('answerText').textContent = text;
-  document.getElementById('googleProofBtn').href = 'https://www.google.com/search?q=' + encodeURIComponent(ytQuery);
-  document.getElementById('ytVideoBtn').href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(ytQuery);
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-  speakText(text);
-}
-
-function handleSearch() {
-  const q = document.getElementById('queryInput').value.trim();
-  if (!q) return;
-  const low = q.toLowerCase();
-  let matched = null;
-  for (const c of chaptersData) {
-    if (low.includes(c.en[0].split('.')[1].trim().toLowerCase().split(' ')[0])) { matched = c; break; }
-  }
-  if (!matched) {
-    for (const j of jobsData) {
-      if (low.includes('jnv') || low.includes('aps') || low.includes('kvs') || low.includes('school') || low.includes('job') || low.includes('टीचर') || low.includes('ਨੌਕਰੀ') || low.includes('ਸਕੂਲ')) {
-        matched = j; break;
-      }
+  const ui = {
+    hi: {
+      langBtn: '🌐 भाषा: हिंदी',
+      voiceBtn: voiceOn ? '🔊 आवाज़: चालू' : '🔇 आवाज़: बंद',
+      earnBtn: '💰 फ़ीस व कमाई सेटअप',
+      sub: 'Zero से World #1 डांसर और सरकारी स्कूल (APS • AFS • JNV • KVS) टीचर करियर गाइड',
+      ph: 'डांस स्टेप, 8-काउंट बीट या स्कूल जॉब पूछें...',
+      go: 'खोजें',
+      banT: '🎓 ऑनलाइन डांस क्लास व स्कूल वर्कशॉप बुकिंग',
+      banS: 'सीधे मास्टर कोच से बेसिक से प्रो ट्रेनिंग व इंटरव्यू तैयारी',
+      banB: 'बुक करें ₹199',
+      badge: '⚡ 0.01s LIVE • बोलने वाला डांस व करियर कोच तैयार',
+      ans: 'नमस्ते! DanceVerse World Academy में स्वागत है। नीचे किसी भी चैप्टर पर टैप करें—मैं शून्य (Zero) से World #1 डांसर बनने और आर्मी (APS), एयरफोर्स (AFS), नवोदय (JNV) व केंद्रीय विद्यालय (KVS) में डांस टीचर नौकरी पाने का पूरा रास्ता बोलकर बताऊँगा।',
+      spk: '🔊 ऊँची आवाज़ में सुनें',
+      stp: '⏹️ आवाज़ रोकें',
+      prf: '🔍 Google प्रूफ़',
+      yt: '▶️ डांस वीडियो देखें',
+      beatT: '🎵 लाइव 8-Count Beat Studio (प्रैक्टिस काउंटर)',
+      slowB: '▶️ स्लो प्रैक्टिस (95 BPM)',
+      fastB: '⚡ फ़ास्ट बीट (122 BPM)',
+      stopB: '⏹️ बीट रोकें',
+      bookT: '📘 Zero से World #1 डांसर बुक (10 चैप्टर)',
+      jobsT: '🏫 सरकारी व प्राइवेट स्कूल डांस टीचर जॉब गाइड',
+      shopT: '👟 डांस शूज़, स्पीकर व प्रैक्टिस सामान (Global Store)',
+      n1: 'होम कोच', n2: 'बीट स्टूडियो', n3: 'डांस बुक', n4: 'स्कूल जॉब', n5: 'कमाई/फ़ीस'
+    },
+    pa: {
+      langBtn: '🌐 ਭਾਸ਼ਾ: ਪੰਜਾਬੀ',
+      voiceBtn: voiceOn ? '🔊 ਆਵਾਜ਼: ਚਾਲੂ' : '🔇 ਆਵਾਜ਼: ਬੰਦ',
+      earnBtn: '💰 ਫੀਸ ਤੇ ਕਮਾਈ ਸੈੱਟਅੱਪ',
+      sub: 'Zero ਤੋਂ World #1 ਡਾਂਸਰ ਅਤੇ ਸਰਕਾਰੀ ਸਕੂਲ (APS • AFS • JNV • KVS) ਟੀਚਰ ਕਰੀਅਰ ਗਾਈਡ',
+      ph: 'ਡਾਂਸ ਸਟੈੱਪ, 8-ਕਾਊਂਟ ਬੀਟ ਜਾਂ ਸਕੂਲ ਜੌਬ ਪੁੱਛੋ...',
+      go: 'ਖੋਜੋ',
+      banT: '🎓 ਆਨਲਾਈਨ ਡਾਂਸ ਕਲਾਸ ਤੇ ਸਕੂਲ ਵਰਕਸ਼ਾਪ ਬੁਕਿੰਗ',
+      banS: 'ਸਿੱਧੇ ਮਾਸਟਰ ਕੋਚ ਤੋਂ ਬੇਸਿਕ ਤੋਂ ਪ੍ਰੋ ਟ੍ਰੇਨਿੰਗ ਤੇ ਇੰਟਰਵਿਊ ਤਿਆਰੀ',
+      banB: 'ਬੁੱਕ ਕਰੋ ₹199',
+      badge: '⚡ 0.01s LIVE • ਬੋਲਣ ਵਾਲਾ ਡਾਂਸ ਤੇ ਕਰੀਅਰ ਕੋਚ ਤਿਆਰ',
+      ans: 'ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! DanceVerse World Academy ਵਿੱਚ ਜੀ ਆਇਆਂ ਨੂੰ। ਹੇਠਾਂ ਕਿਸੇ ਵੀ ਚੈਪਟਰ ਤੇ ਟੈਪ ਕਰੋ—ਮੈਂ ਜ਼ੀਰੋ ਤੋਂ World #1 ਡਾਂਸਰ ਬਣਨ ਅਤੇ ਆਰਮੀ (APS), ਏਅਰਫੋਰਸ (AFS), ਨਵੋਦਿਆ (JNV) ਤੇ KVS ਵਿੱਚ ਡਾਂਸ ਟੀਚਰ ਨੌਕਰੀ ਪਾਉਣ ਦਾ ਪੂਰਾ ਰਸਤਾ ਬੋਲ ਕੇ ਦੱਸਾਂਗਾ।',
+      spk: '🔊 ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਸੁਣੋ',
+      stp: '⏹️ ਆਵਾਜ਼ ਰੋਕੋ',
+      prf: '🔍 Google ਪਰੂਫ਼',
+      yt: '▶️ ਡਾਂਸ ਵੀਡੀਓ ਦੇਖੋ',
+      beatT: '🎵 ਲਾਈਵ 8-Count Beat Studio (ਪ੍ਰੈਕਟਿਸ ਕਾਊਂਟਰ)',
+      slowB: '▶️ ਸਲੋ ਪ੍ਰੈਕਟਿਸ (95 BPM)',
+      fastB: '⚡ ਫ਼ਾਸਟ ਬੀਟ (122 BPM)',
+      stopB: '⏹️ ਬੀਟ ਰੋਕੋ',
+      bookT: '📘 Zero ਤੋਂ World #1 ਡਾਂਸਰ ਬੁੱਕ (10 ਚੈਪਟਰ)',
+      jobsT: '🏫 ਸਰਕਾਰੀ ਤੇ ਪ੍ਰਾਈਵੇਟ ਸਕੂਲ ਡਾਂਸ ਟੀਚਰ ਜੌਬ ਗਾਈਡ',
+      shopT: '👟 ਡਾਂਸ ਸ਼ੂਜ਼, ਸਪੀਕਰ ਤੇ ਪ੍ਰੈਕਟਿਸ ਸਾਮਾਨ (Global Store)',
+      n1: 'ਹੋਮ ਕੋਚ', n2: 'ਬੀਟ ਸਟੂਡੀਓ', n3: 'ਡਾਂਸ ਬੁੱਕ', n4: 'ਸਕੂਲ ਜੌਬ', n5: 'ਕਮਾਈ/ਫੀਸ'
+    },
+    en: {
+      langBtn: '🌐 Language: English',
+      voiceBtn: voiceOn ? '🔊 Voice: ON' : '🔇 Voice: OFF',
+      earnBtn: '💰 Fees & Earn Setup',
+      sub: 'Zero to World #1 Dancer & Govt School (APS • AFS • JNV • KVS) Teacher Career Guide',
+      ph: 'Ask dance step, 8-count beat or school job...',
+      go: 'Search',
+      banT: '🎓 Online Dance Class & School Workshop Booking',
+      banS: 'Direct Master Coach training from Zero to Pro & Interview prep',
+      banB: 'Book ₹199 / $5',
+      badge: '⚡ 0.01s LIVE • Voice Dance & Career Coach Ready',
+      ans: 'Welcome to DanceVerse World Academy! Tap any chapter below to hear step-by-step guidance from Zero Basic to World #1 Dancer and Govt School (APS, AFS, JNV, KVS) Dance Teacher careers.',
+      spk: '🔊 Listen Loud',
+      stp: '⏹️ Stop Voice',
+      prf: '🔍 Google Proof',
+      yt: '▶️ Watch Dance Videos',
+      beatT: '🎵 Live 8-Count Beat Studio (Practice Counter)',
+      slowB: '▶️ Slow Practice (95 BPM)',
+      fastB: '⚡ Fast Beat (122 BPM)',
+      stopB: '⏹️ Stop Beat',
+      bookT: '📘 Zero to World #1 Dancer Book (10 Chapters)',
+      jobsT: '🏫 Govt & Private School Dance Teacher Job Guide',
+      shopT: '👟 Dance Shoes, Speakers & Gear (Global Store)',
+      n1: 'Home Coach', n2: 'Beat Studio', n3: 'Dance Book', n4: 'School Jobs', n5: 'Earn/Fees'
     }
-  }
-  if (matched) {
-    selectTopic(matched.ans[currentLang], matched.yt);
-    return;
-  }
-  const reply = {
-    hi: "आपके सवाल '" + q + "' के लिए सलाह: रोज़ 15 मिनट वार्म-अप व 8-काउंट बीट पर अभ्यास करें और नीचे दिए गए 'Google प्रूफ़' या 'डांस वीडियो देखें' बटन पर टैप करके लाइव ट्यूटोरियल देखें।",
-    pa: "ਤੁਹਾਡੇ ਸਵਾਲ '" + q + "' ਲਈ ਸਲਾਹ: ਰੋਜ਼ 15 ਮਿੰਟ ਵਾਰਮ-ਅੱਪ ਤੇ 8-ਕਾਊਂਟ ਬੀਟ 'ਤੇ ਅਭਿਆਸ ਕਰੋ ਅਤੇ ਹੇਠਾਂ ਦਿੱਤੇ 'Google ਪਰੂਫ਼' ਜਾਂ 'ਡਾਂਸ ਵੀਡੀਓ ਦੇਖੋ' ਬਟਨ 'ਤੇ ਟੈਪ ਕਰੋ।",
-    en: "Coach advice for '" + q + "': Practice 15 minutes of warm-up and 8-count rhythm daily, and tap 'Watch Dance Videos' below for step-by-step demonstrations."
-  };
-  selectTopic(reply[currentLang], q + " dance tutorial");
-}
+  }[curLang];
 
-function speakCurrent() {
-  speakText(document.getElementById('answerText').textContent);
+  document.getElementById('langBtn').innerText = ui.langBtn;
+  document.getElementById('voiceToggleBtn').innerText = ui.voiceBtn;
+  document.getElementById('earnBtn').innerText = ui.earnBtn;
+  document.getElementById('subTitle').innerText = ui.sub;
+  document.getElementById('qInput').placeholder = ui.ph;
+  document.getElementById('goBtn').innerText = ui.go;
+  document.getElementById('banTitle').innerText = ui.banT;
+  document.getElementById('banSub').innerText = ui.banS;
+  document.getElementById('banBtn').innerText = ui.banB;
+  document.getElementById('liveBadge').innerText = ui.badge;
+  document.getElementById('ansBox').innerText = ui.ans;
+  document.getElementById('speakBtn').innerText = ui.spk;
+  document.getElementById('stopBtn').innerText = ui.stp;
+  document.getElementById('googleProofLink').innerText = ui.prf;
+  document.getElementById('ytProofLink').innerText = ui.yt;
+  document.getElementById('beatTitle').innerText = ui.beatT;
+  document.getElementById('slowBeatBtn').innerText = ui.slowB;
+  document.getElementById('fastBeatBtn').innerText = ui.fastB;
+  document.getElementById('stopBeatBtn').innerText = ui.stopB;
+  document.getElementById('bookTitle').innerText = ui.bookT;
+  document.getElementById('jobsTitle').innerText = ui.jobsT;
+  document.getElementById('shopTitle').innerText = ui.shopT;
+  document.getElementById('nav1').querySelector('span').innerText = ui.n1;
+  document.getElementById('nav2').querySelector('span').innerText = ui.n2;
+  document.getElementById('nav3').querySelector('span').innerText = ui.n3;
+  document.getElementById('nav4').querySelector('span').innerText = ui.n4;
+  document.getElementById('nav5').querySelector('span').innerText = ui.n5;
+
+  renderAll();
+  speakText(ui.ans);
 }
 
 function speakText(txt) {
-  if (!voiceEnabled || !('speechSynthesis' in window)) return;
-  window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(txt);
-  u.lang = currentLang === 'pa' ? 'pa-IN' : (currentLang === 'en' ? 'en-US' : 'hi-IN');
-  u.rate = 0.96;
-  u.pitch = 1.0;
-  window.speechSynthesis.speak(u);
+  if (!voiceOn) return;
+  try {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(txt);
+    u.lang = curLang === 'pa' ? 'pa-IN' : (curLang === 'en' ? 'en-US' : 'hi-IN');
+    u.rate = 0.96;
+    window.speechSynthesis.speak(u);
+  } catch (e) {}
+}
+function speakNow() { speakText(document.getElementById('ansBox').innerText); }
+function stopVoice() { try { window.speechSynthesis.cancel(); } catch (e) {} }
+function toggleVoice() {
+  voiceOn = !voiceOn;
+  if (!voiceOn) stopVoice();
+  cycleLang(); cycleLang(); cycleLang();
 }
 
-function stopSpeech() {
-  if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+// 8-Count Live Beat Studio
+function startBeat(bpm) {
+  stopBeat();
+  const ms = Math.round(60000 / bpm);
+  curBeat = 0;
+  beatTimer = setInterval(() => {
+    curBeat = (curBeat % 8) + 1;
+    for (let i = 1; i <= 8; i++) {
+      document.getElementById('b' + i).className = (i === curBeat) ? 'active' : '';
+    }
+    if (voiceOn) {
+      try {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(String(curBeat));
+        u.lang = 'en-US';
+        u.rate = 1.25;
+        window.speechSynthesis.speak(u);
+      } catch (e) {}
+    }
+  }, ms);
+}
+function stopBeat() {
+  if (beatTimer) clearInterval(beatTimer);
+  beatTimer = null;
+  for (let i = 1; i <= 8; i++) document.getElementById('b' + i).className = '';
 }
 
 function startMic() {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if (!SR) {
-    alert("आपके ब्राउज़र में माइक सपोर्ट उपलब्ध नहीं है। कृपया टाइप करके खोजें।");
-    return;
-  }
-  stopSpeech();
-  const rec = new SR();
-  rec.lang = currentLang === 'pa' ? 'pa-IN' : (currentLang === 'en' ? 'en-US' : 'hi-IN');
-  rec.onresult = (e) => {
-    document.getElementById('queryInput').value = e.results[0][0].transcript;
-    handleSearch();
+  if (!SR) { alert('Chrome माइक का उपयोग करें'); return; }
+  const r = new SR();
+  r.lang = curLang === 'pa' ? 'pa-IN' : (curLang === 'en' ? 'en-US' : 'hi-IN');
+  r.onresult = (e) => {
+    document.getElementById('qInput').value = e.results[0][0].transcript;
+    askCoach();
   };
-  rec.start();
+  r.start();
 }
 
-function startBeat(bpm) {
-  stopBeat();
-  stopSpeech();
-  beatCount = 0;
-  const interval = Math.round(60000 / bpm);
-  const display = document.getElementById('beatDisplay');
-  const tick = () => {
-    beatCount = (beatCount % 8) + 1;
-    display.textContent = "COUNT: " + beatCount + "  (" + bpm + " BPM)";
-    if (voiceEnabled && 'speechSynthesis' in window) {
-      window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(String(beatCount));
-      u.lang = 'en-US';
-      u.rate = 1.3;
-      window.speechSynthesis.speak(u);
-    }
-  };
-  tick();
-  beatTimer = setInterval(tick, interval);
-}
-
-function stopBeat() {
-  if (beatTimer) { clearInterval(beatTimer); beatTimer = null; }
-  document.getElementById('beatDisplay').textContent = "1 • 2 • 3 • 4 • 5 • 6 • 7 • 8";
-}
-
-function bookSession() {
-  const upiUrl = "upi://pay?pa=" + encodeURIComponent(savedUpi) + "&pn=DanceVerse%20World%20Academy&am=199&cu=INR&tn=Dance%20Class%20Booking";
-  const msg = {
-    hi: "ऑनलाइन डांस क्लास व सरकारी स्कूल इंटरव्यू तैयारी बुकिंग के लिए आपकी UPI ID (" + savedUpi + ") पर ₹199 पेमेंट लिंक खुल रहा है।",
-    pa: "ਆਨਲਾਈਨ ਡਾਂਸ ਕਲਾਸ ਤੇ ਸਰਕਾਰੀ ਸਕੂਲ ਇੰਟਰਵਿਊ ਤਿਆਰੀ ਬੁਕਿੰਗ ਲਈ ਤੁਹਾਡੀ UPI ID (" + savedUpi + ") 'ਤੇ ₹199 ਪੇਮੈਂਟ ਲਿੰਕ ਖੁੱਲ੍ਹ ਰਿਹਾ ਹੈ।",
-    en: "Opening ₹199 booking payment link to UPI ID (" + savedUpi + ") for Online Dance Class & School Interview Coaching."
-  };
-  document.getElementById('answerText').textContent = msg[currentLang];
-  speakText(msg[currentLang]);
-  window.location.href = upiUrl;
+function bookClass() {
+  const upi = localStorage.getItem('dv_upi') || 'dc91deepak@oksbi';
+  window.location.href = `upi://pay?pa=${encodeURIComponent(upi)}&pn=DanceVerse%20World%20Academy&am=199&cu=INR&tn=Online%20Dance%20Class`;
 }
 
 function openEarnModal() {
-  document.getElementById('upiInput').value = savedUpi;
-  document.getElementById('tagInput').value = savedTag;
-  document.getElementById('ytLinkInput').value = savedYt;
+  document.getElementById('upiInput').value = localStorage.getItem('dv_upi') || 'dc91deepak@oksbi';
+  document.getElementById('affInput').value = localStorage.getItem('dv_aff') || 'priceguard-21';
+  document.getElementById('ytInput').value = localStorage.getItem('dv_yt') || '';
   document.getElementById('earnModal').style.display = 'flex';
 }
-
-function closeEarnModal() {
-  document.getElementById('earnModal').style.display = 'none';
-}
-
-function saveEarnSettings() {
-  const u = document.getElementById('upiInput').value.trim();
-  const t = document.getElementById('tagInput').value.trim();
-  const y = document.getElementById('ytLinkInput').value.trim();
-  if (u) { savedUpi = u; localStorage.setItem('dv_upi', u); }
-  if (t) { savedTag = t; localStorage.setItem('dv_tag', t); }
-  if (y) { savedYt = y; localStorage.setItem('dv_yt', y); }
+function closeEarnModal() { document.getElementById('earnModal').style.display = 'none'; }
+function saveEarn() {
+  localStorage.setItem('dv_upi', document.getElementById('upiInput').value.trim() || 'dc91deepak@oksbi');
+  localStorage.setItem('dv_aff', document.getElementById('affInput').value.trim() || 'priceguard-21');
+  localStorage.setItem('dv_yt', document.getElementById('ytInput').value.trim());
   closeEarnModal();
   renderAll();
-  const ok = "✅ सेटिंग सेव हो गई! UPI: " + savedUpi + " | Affiliate Tag: " + savedTag;
-  document.getElementById('answerText').textContent = ok;
-  speakText(ok);
+  alert('✅ आपकी DanceVerse कमाई व वीडियो सेटिंग सेव हो गई है!');
 }
 
-function scrollToId(id, el) {
-  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
-  if (el) el.classList.add('active');
-  const target = document.getElementById(id);
-  if (target) target.scrollIntoView({ behavior: 'smooth' });
-}
-
-// Smooth continuous ticker animation
-let tickerPos = 0;
-function animateTicker() {
-  const track = document.getElementById('tickerTrack');
-  if (track) {
-    tickerPos -= 0.7;
-    if (Math.abs(tickerPos) >= track.scrollWidth / 2) tickerPos = 0;
-    track.style.transform = 'translateX(' + tickerPos + 'px)';
-  }
-  requestAnimationFrame(animateTicker);
+function scrollToSec(id) {
+  if (id === 'top') window.scrollTo({top: 0, behavior: 'smooth'});
+  else document.getElementById(id).scrollIntoView({behavior: 'smooth'});
 }
 
 renderAll();
-requestAnimationFrame(animateTicker);
 </script>
 </body>
 </html>
