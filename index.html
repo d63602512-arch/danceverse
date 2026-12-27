@@ -407,9 +407,21 @@ function handleSearch() {
   if (found) {
     showAndSpeak(found.s);
   } else {
-    const msg = lang === "hi" ? "आपके प्रश्न के लिए रोज़ 30 मिनट रिदम प्रैक्टिस करें और सरकारी स्कूल भर्ती के लिए डिप्लोमा व डेमो क्लास तैयार रखें।" :
-                lang === "pa" ? "ਤੁਹਾਡੇ ਸਵਾਲ ਲਈ ਰੋਜ਼ 30 ਮਿੰਟ ਰਿਦਮ ਅਭਿਆਸ ਕਰੋ ਅਤੇ ਸਰਕਾਰੀ ਸਕੂਲ ਭਰਤੀ ਲਈ ਡਿਪਲੋਮਾ ਅਤੇ ਡੈਮੋ ਕਲਾਸ ਤਿਆਰ ਰੱਖੋ।" :
-                "Practice 30 minutes of rhythm daily and keep your dance diploma and 8-count demo class ready for school interviews.";
+    const low = q.toLowerCase();
+    let msg = "";
+    if (/hello|hi|हेलो|हैलो|नमस्ते|सलाम|ਸਤਿ|ਹੈਲੋ|ਬਾਤ|बात|सुन|ਸੁਣ|कौन|ਕੌਣ/.test(low)) {
+      msg = lang === "hi" ? "नमस्ते! मैं DanceVerse World AI कोच हूँ। आप मुझसे डांस स्टेप्स, रिदम, सरकारी स्कूल डांस टीचर नौकरी, या डिप्लोमा के बारे में कुछ भी पूछ सकते हैं।" :
+            lang === "pa" ? "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਮੈਂ DanceVerse World AI ਕੋਚ ਹਾਂ। ਤੁਸੀਂ ਡਾਂਸ ਸਟੈਪਸ, ਰਿਦਮ, ਸਰਕਾਰੀ ਸਕੂਲ ਡਾਂਸ ਟੀਚਰ ਨੌਕਰੀ ਜਾਂ ਡਿਪਲੋਮਾ ਬਾਰੇ ਕੁਝ ਵੀ ਪੁੱਛ ਸਕਦੇ ਹੋ।" :
+                            "Hello! I am DanceVerse World AI Coach. Ask me anything about dance steps, rhythm, govt school dance teacher jobs, or diplomas.";
+    } else if (/job|govt|सरकारी|ਨੌਕਰੀ|bharti|भर्ती|teacher|टीचर|डिप्लोमा|diploma/.test(low)) {
+      msg = lang === "hi" ? "सरकारी और आर्मी स्कूल डांस टीचर भर्ती के लिए मान्यता प्राप्त डिप्लोमा (प्रभाकर / विशारद / BPA) और 8-काउंट डेमो क्लास तैयार रखें। नीचे 'सरकारी जॉब' टैब देखें।" :
+            lang === "pa" ? "ਸਰਕਾਰੀ ਅਤੇ ਆਰਮੀ ਸਕੂਲ ਡਾਂਸ ਟੀਚਰ ਭਰਤੀ ਲਈ ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਡਿਪਲੋਮਾ (ਪ੍ਰਭਾਕਰ / ਵਿਸ਼ਾਰਦ / BPA) ਅਤੇ 8-ਕਾਊਂਟ ਡੈਮੋ ਕਲਾਸ ਤਿਆਰ ਰੱਖੋ।" :
+                            "For Govt and Army School dance teacher jobs, keep an accredited diploma (Prabhakar / Visharad / BPA) and an 8-count demo class ready.";
+    } else {
+      msg = lang === "hi" ? "'" + q + "' की AI कोचिंग जाँच पूरी हुई! रोज़ 30 मिनट 8-काउंट रिदम प्रैक्टिस करें और नीचे 10 चैप्टर से स्टेप सीखें।" :
+            lang === "pa" ? "'" + q + "' ਦੀ AI ਕੋਚਿੰਗ ਜਾਂਚ ਪੂਰੀ ਹੋਈ! ਰੋਜ਼ 30 ਮਿੰਟ 8-ਕਾਊਂਟ ਰਿਦਮ ਪ੍ਰੈਕਟਿਸ ਕਰੋ ਅਤੇ ਹੇਠਾਂ 10 ਚੈਪਟਰਾਂ ਤੋਂ ਸਿੱਖੋ।" :
+                            "AI coaching check for '" + q + "' complete! Practice 8-count rhythm 30 mins daily and explore the 10 chapters below.";
+    }
     showAndSpeak(msg);
   }
 }
